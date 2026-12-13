@@ -3,6 +3,7 @@ import test from 'node:test';
 import { normalizeIndustry } from '../src/industries.mjs';
 import { buildInsights, normalizeCohort } from './insights.mjs';
 import { classifyFamily, familyReport, FAMILY_NAMES } from '../src/job-families.mjs';
+import { isCityOption } from '../src/city-filter.mjs';
 import { mergeCampusJobs, validateDataset } from './job-data.mjs';
 
 test('normalizes differently written industries to one name', () => {
@@ -65,4 +66,22 @@ test('aggregates multi-value fields per job and keeps deadline coverage explicit
   assert.deepEqual(insights.companies, { top: [['甲', 2], ['乙', 1]], singleRecord: 1 });
   assert.deepEqual(insights.sources, [['offer先生', 2], ['手动导入', 1]]);
   assert.equal(normalizeCohort('不限届'), '不限');
+});
+
+test('excludes province-only names from city filter options and insights city rankings', () => {
+  for (const prov of ['安徽', '广东', '新疆', '内蒙古']) assert.equal(isCityOption(prov), false);
+  for (const city of ['合肥', '北京', '上海', '香港', '澳门', '全国', '海外']) assert.equal(isCityOption(city), true);
+
+  const insights = buildInsights({
+    generatedAt: '2026-12-14T00:00:00.000Z',
+    jobs: [
+      { id: 'j1', company: '甲', title: '后端开发', cities: ['安徽', '合肥'], provinces: ['安徽'], industry: 'IT', cohort: '2027届', deadline: null },
+      { id: 'j2', company: '乙', title: '后端开发', cities: ['广东'], provinces: ['广东'], industry: 'IT', cohort: '2027届', deadline: null },
+    ],
+  });
+  assert.equal(insights.totals.cities, 1);
+  assert.equal(insights.totals.provinces, 2);
+  assert.deepEqual(insights.cities, [['合肥', 1]]);
+  assert.deepEqual(insights.provinces, [['安徽', 1], ['广东', 1]]);
+  assert.deepEqual(insights.families.find((f) => f.name === '后端开发')?.topCities, [['合肥', 1]]);
 });

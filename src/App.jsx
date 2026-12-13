@@ -6,6 +6,7 @@ import { detectProfile, hasProfile, mergeDetected } from './recommend/profile.mj
 import { familyStats, rankJobs } from './recommend/score.mjs';
 import { loadProfile, ProfileCard, ProfileDialog, saveProfile, storedResume } from './recommend/ProfilePanel.jsx';
 import LocalBoardPanel from './LocalBoardPanel.jsx';
+import { isCityOption } from './city-filter.mjs';
 
 const PAGE_SIZE = 30;
 const STORAGE_KEY = 'campus-opportunities:favorites:v1';
@@ -242,11 +243,11 @@ export default function App() {
   const options = useMemo(() => ({
     province: uniqueOptions(jobs, 'province'),
     city: filters.province
-      ? [...new Set(jobs.flatMap((job) => (job.locations || []).filter((location) => location.province === filters.province).map((location) => location.city)))].sort((a, b) => a.localeCompare(b, 'zh-CN'))
-      : uniqueOptions(jobs, 'city'),
+      ? [...new Set(jobs.flatMap((job) => (job.locations || []).filter((location) => location.province === filters.province && isCityOption(location.city)).map((location) => location.city)))].sort((a, b) => a.localeCompare(b, 'zh-CN'))
+      : uniqueOptions(jobs, 'city').filter(isCityOption),
     industry: uniqueOptions(jobs, 'industry'), family: uniqueOptions(jobs, 'family'), cohort: uniqueOptions(jobs, 'cohort'), batch: uniqueOptions(jobs, 'batch'),
   }), [jobs, filters.province]);
-  const cityNames = useMemo(() => uniqueOptions(jobs, 'city').filter((city) => !['全国', '海外'].includes(city)), [jobs]);
+  const cityNames = useMemo(() => uniqueOptions(jobs, 'city').filter((city) => isCityOption(city) && !['全国', '海外'].includes(city)), [jobs]);
   const stats = useMemo(() => familyStats(jobs), [jobs]);
   // 画像来自简历时，每次打开都按最新简历刷新没被手动改过的字段；从简历生成器跳转过来时也一样
   useEffect(() => {

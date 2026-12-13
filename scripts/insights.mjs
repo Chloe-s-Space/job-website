@@ -1,6 +1,7 @@
 import { fieldValues } from '../src/job-fields.mjs';
 import { normalizeIndustry } from '../src/industries.mjs';
 import { classifyFamily, familyReport, FAMILY_NAMES } from '../src/job-families.mjs';
+import { isCityOption } from '../src/city-filter.mjs';
 
 // “全国”“海外”不是具体城市，单独计数，不进城市排行。
 export const BROAD_LOCATIONS = ['全国', '海外'];
@@ -26,7 +27,7 @@ export function normalizeCohort(value) {
 export function buildInsights(dataset) {
   const jobs = dataset.jobs;
   const referenceDate = dataset.generatedAt ? chinaDate.format(new Date(dataset.generatedAt)) : null;
-  const specificCities = (job) => (job.cities || []).filter((city) => !BROAD_LOCATIONS.includes(city));
+  const specificCities = (job) => (job.cities || []).filter((city) => isCityOption(city) && !BROAD_LOCATIONS.includes(city));
   const familiesByJob = jobs.map((job) => fieldValues(classifyFamily(job.title)));
 
   const cityCounts = tally(jobs.flatMap(specificCities));
