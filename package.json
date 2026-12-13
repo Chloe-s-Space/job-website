@@ -8,7 +8,7 @@
     "dev": "vite",
     "prebuild": "node scripts/build-insights.mjs",
     "build": "vite build",
-    "postbuild": "node scripts/build-local-board.mjs",
+    "postbuild": "node scripts/minify-dist-json.mjs && node scripts/build-local-board.mjs",
     "preview": "vite preview",
     "check:data": "node scripts/validate-data.mjs",
     "test": "node --test scripts/*.test.mjs local-board/test/*.test.mjs",

@@ -165,7 +165,7 @@ export default function InsightsApp() {
   const today = chinaDate.format(new Date());
 
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}insights.json`, { cache: 'no-cache' })
+    fetch(`${import.meta.env.BASE_URL}insights.json`)
       .then((response) => { if (!response.ok) throw new Error('data unavailable'); return response.json(); })
       .then((value) => { if (!value?.totals) throw new Error('invalid data'); setData(value); })
       .catch(() => setFailed(true));

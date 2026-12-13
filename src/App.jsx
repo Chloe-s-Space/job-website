@@ -225,7 +225,7 @@ export default function App() {
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
 
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}jobs.json`, { cache: 'no-cache' })
+    fetch(`${import.meta.env.BASE_URL}jobs.json`)
       .then((response) => { if (!response.ok) throw new Error('data unavailable'); return response.json(); })
       .then((data) => { if (!Array.isArray(data.jobs)) throw new Error('invalid data'); setDataset(data); })
       .catch(() => setLoadError(true));
