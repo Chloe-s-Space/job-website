@@ -212,7 +212,11 @@ function refreshedText(iso) {
 export default function App() {
   const today = todayInChina();
   const [dataset, setDataset] = useState(null);
+  const [fullLoaded, setFullLoaded] = useState(false);
+  const [fullError, setFullError] = useState(false);
+  const [reloadTick, setReloadTick] = useState(0);
   const [loadError, setLoadError] = useState(false);
+  const hasDatasetRef = useRef(false);
   const [initialUrl] = useState(readUrlState);
   const [query, setQuery] = useState(initialUrl.query);
   const [filters, setFilters] = useState(initialUrl.filters);
@@ -225,11 +229,60 @@ export default function App() {
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
 
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}jobs.json`)
-      .then((response) => { if (!response.ok) throw new Error('data unavailable'); return response.json(); })
-      .then((data) => { if (!Array.isArray(data.jobs)) throw new Error('invalid data'); setDataset(data); })
-      .catch(() => setLoadError(true));
-  }, []);
+    let cancelled = false;
+    const baseUrl = import.meta.env.BASE_URL;
+    const fetchJobsJson = async (url) => {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error('data unavailable');
+      const data = await response.json();
+      if (!Array.isArray(data?.jobs)) throw new Error('invalid data');
+      return data;
+    };
+    const fetchWithRetry = async (url, retries = 2, delayMs = 1500) => {
+      let lastError;
+      for (let attempt = 0; attempt <= retries; attempt += 1) {
+        if (cancelled) throw new Error('cancelled');
+        try {
+          return await fetchJobsJson(url);
+        } catch (error) {
+          lastError = error;
+          if (attempt < retries && !cancelled) {
+            await new Promise((resolve) => window.setTimeout(resolve, delayMs));
+          }
+        }
+      }
+      throw lastError;
+    };
+    if (reloadTick === 0) {
+      fetchJobsJson(`${baseUrl}jobs-preview.json`)
+        .then((preview) => {
+          if (!cancelled && !hasDatasetRef.current) {
+            hasDatasetRef.current = true;
+            setDataset(preview);
+          }
+        })
+        .catch(() => { /* Preview chunk is optional; fall back to full dataset. */ });
+    }
+    fetchWithRetry(`${baseUrl}jobs.json`)
+      .then((data) => {
+        if (cancelled) return;
+        hasDatasetRef.current = true;
+        setDataset(data);
+        setFullLoaded(true);
+        setFullError(false);
+        setLoadError(false);
+      })
+      .catch(() => {
+        if (cancelled) return;
+        if (hasDatasetRef.current) setFullError(true);
+        else setLoadError(true);
+      });
+    return () => { cancelled = true; };
+  }, [reloadTick]);
+  const retryFullLoad = () => {
+    setFullError(false);
+    setReloadTick((tick) => tick + 1);
+  };
 
   useEffect(() => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(favorites)); } catch { /* Browsers may block local storage. */ } }, [favorites]);
   useEffect(() => { setPage(1); }, [query, filters, tab, sort, profile]);
@@ -237,9 +290,10 @@ export default function App() {
 
   const jobs = useMemo(() => (dataset?.jobs || []).filter((job) => !job.deadline || job.deadline >= today), [dataset, today]);
   useEffect(() => {
+    if (!fullLoaded) return;
     const ids = new Set(jobs.map((job) => job.id));
-    if (dataset) setFavorites((current) => current.filter((id) => ids.has(id)));
-  }, [dataset, jobs]);
+    setFavorites((current) => current.filter((id) => ids.has(id)));
+  }, [fullLoaded, jobs]);
   const options = useMemo(() => ({
     province: uniqueOptions(jobs, 'province'),
     city: filters.province
@@ -251,25 +305,25 @@ export default function App() {
   const stats = useMemo(() => familyStats(jobs), [jobs]);
   // 画像来自简历时，每次打开都按最新简历刷新没被手动改过的字段；从简历生成器跳转过来时也一样
   useEffect(() => {
-    if (!dataset) return;
+    if (!fullLoaded) return;
     const resume = storedResume();
     if (resume && (initialUrl.fromResume || profile?.source === 'resume')) {
       setProfile((current) => mergeDetected(current, detectProfile(resume, cityNames), { source: 'resume' }));
     } else if (initialUrl.fromResume) {
       setProfileDialog({ intro: { warn: true, text: '简历生成器里还没有你自己的简历（示例内容不会用于推荐）。可以上传 PDF 或手动设置画像。' } });
     }
-    // 只在数据加载完成时执行一次
+    // 只在全量数据加载完成时执行一次
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [dataset]);
+  }, [fullLoaded]);
   // 网址里带来的值不在当前数据里时清掉，避免下拉框显示空白却仍在筛选
   useEffect(() => {
-    if (!dataset) return;
+    if (!fullLoaded) return;
     setFilters((current) => {
       const next = { ...current };
       for (const key of ['province', 'city', 'industry', 'family', 'cohort', 'batch']) if (next[key] && !options[key].includes(next[key])) next[key] = '';
       return Object.keys(next).some((key) => next[key] !== current[key]) ? next : current;
     });
-  }, [dataset, options]);
+  }, [fullLoaded, options]);
   useEffect(() => {
     const params = new URLSearchParams();
     if (query.trim()) params.set('q', query.trim());
@@ -351,7 +405,7 @@ export default function App() {
       <section className="opener" aria-labelledby="page-title">
         <div className="opener-text">
           <h1 id="page-title">慢慢找，总有一份适合你</h1>
-          <p className="standfirst">{dataset ? <>这一季收录了 <span className="num">{jobs.length.toLocaleString('zh-CN')}</span> 个{dataset.mode === 'demo' ? '演示' : ''}岗位，其中 <mark className="highlight"><span className="num">{soonCount.toLocaleString('zh-CN')}</span> 个这周截止</mark>。不用一次看完，先从你在意的城市开始。</> : '正在把卡片拿出来。'}</p>
+          <p className="standfirst">{dataset ? dataset.partial ? <>这一季收录了 <span className="num">{(dataset.totalJobs || jobs.length).toLocaleString('zh-CN')}</span> 个岗位，先拿出最近更新的 <span className="num">{jobs.length.toLocaleString('zh-CN')}</span> 个，{fullError ? '其余数据加载较慢。' : '其余正在后台加载…'}</> : <>这一季收录了 <span className="num">{jobs.length.toLocaleString('zh-CN')}</span> 个{dataset.mode === 'demo' ? '演示' : ''}岗位，其中 <mark className="highlight"><span className="num">{soonCount.toLocaleString('zh-CN')}</span> 个这周截止</mark>。不用一次看完，先从你在意的城市开始。</> : '正在把卡片拿出来。'}</p>
           {refreshed && <p className="opener-note note">{refreshed}{freshCount > 0 && <>，最近一天有 <span className="num">{freshCount}</span> 个岗位更新了信息</>}。</p>}
           <label className="search-box"><Search size={18} aria-hidden="true" /><span className="sr-only">搜索公司、岗位或城市</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="搜公司、岗位或城市" />{query && <button type="button" onClick={() => setQuery('')} aria-label="清空搜索"><X size={15} /></button>}</label>
         </div>
@@ -393,6 +447,7 @@ export default function App() {
           {tab === 'saved' && dataset && <LocalBoardPanel jobs={jobs.filter((job) => favorites.includes(job.id))} />}
           {sort === 'recommend' && !recommending && <div className="recommend-notice"><span>“为你推荐”需要先知道你的方向、城市和届别。设置之前，先按最近更新排着。</span><button type="button" className="button-secondary" onClick={() => setProfileDialog({})}>设置画像</button></div>}
           {recommending && <p className="recommend-caption">岗位没有职位描述，推荐只比较方向、城市、届别和行业；打了勾的是对得上的地方。{profile.cohort && `不面向 ${profile.cohort} 的岗位先收起来了。`}</p>}
+          {dataset?.partial && fullError && <div className="recommend-notice"><span>全量岗位数据加载较慢，当前先展示最近更新的 {jobs.length} 个岗位。</span><button type="button" className="button-secondary" onClick={retryFullLoad}>重试加载全部</button></div>}
           {loadError ? <div className="empty-state"><h3>卡片暂时没拿出来</h3><p className="note">可能是网络慢了一点，刷新一下试试？</p><p className="empty-detail">岗位数据没有加载成功。如果一直这样，可能是网站正在更新。</p><button type="button" className="button-secondary" onClick={() => window.location.reload()}>重新加载</button></div>
             : !dataset ? <CardSkeleton />
             : visible.length ? <><div className="card-list" key={listKey}>{visible.map((job, index) => <JobCard key={job.id} index={index} job={job} favorite={favorites.includes(job.id)} onFavorite={toggleFavorite} reasons={reasonsById.get(job.id)} />)}</div><div className="pagination"><span className="num">第 {((page - 1) * PAGE_SIZE) + 1}–{Math.min(page * PAGE_SIZE, filtered.length)} 个，共 {filtered.length.toLocaleString('zh-CN')} 个</span><div><button type="button" disabled={page <= 1} onClick={() => turnPage(-1)} aria-label="上一页"><ChevronLeft size={18} /></button><strong className="num">{page} / {totalPages}</strong><button type="button" disabled={page >= totalPages} onClick={() => turnPage(1)} aria-label="下一页"><ChevronRight size={18} /></button></div></div></>

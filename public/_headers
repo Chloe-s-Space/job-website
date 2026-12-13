@@ -1,0 +1,8 @@
+/jobs.json
+  Cache-Control: public, max-age=300, s-maxage=600, stale-while-revalidate=86400
+
+/jobs-preview.json
+  Cache-Control: public, max-age=300, s-maxage=600, stale-while-revalidate=86400
+
+/insights.json
+  Cache-Control: public, max-age=300, s-maxage=600, stale-while-revalidate=86400
