@@ -49,7 +49,7 @@ export function minifyJsonFile(filePath) {
  */
 export function minifyDistJson(
   distDir = 'dist',
-  files = ['jobs.json', 'insights.json'],
+  files = ['jobs.json', 'insights.json', 'interviews.json'],
   { previewLimit = DEFAULT_PREVIEW_LIMIT } = {},
 ) {
   const results = [];

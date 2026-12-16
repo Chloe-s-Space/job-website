@@ -1,0 +1,633 @@
+/* 面试经验：登车前的行囊（大便签 + 活页手账本 + 公司面经记事本）。共用外壳在 chrome.css，令牌在 tokens.css。 */
+
+.iv-workspace { max-width: var(--page); margin: 0 auto; padding: 0 var(--s-6); }
+
+/* —— 开篇与快速定位搜索 —— */
+.iv-opener {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 440px);
+  align-items: end;
+  gap: var(--s-8);
+  padding: 56px 0 var(--s-8);
+  border-bottom: 1px solid var(--edge);
+}
+.iv-opener-body { display: grid; gap: var(--s-3); }
+.iv-opener h1 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: var(--t-3xl);
+  line-height: 1.22;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+.iv-standfirst { max-width: 38em; color: var(--ink-soft); font-size: var(--t-lg); line-height: 1.78; }
+.iv-standfirst .num { color: var(--ink); font-weight: 700; }
+.iv-notice-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: 46em;
+  color: var(--ink-faint);
+  font-size: var(--t-xs);
+  line-height: 1.65;
+}
+.iv-notice-line svg { flex: none; margin-top: 3px; color: var(--rust-deep); }
+.iv-notice-line a { color: var(--ink-soft); text-decoration: underline; }
+
+/* 搜索与直达下拉 */
+.iv-search-wrap { position: relative; width: 100%; }
+.iv-search-box {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  width: 100%;
+  height: 52px;
+  padding: 0 var(--s-5);
+  border: 0;
+  border-radius: var(--r-pill);
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-edge), var(--glass-shadow);
+  color: var(--ink-faint);
+  transition: box-shadow var(--d-base) var(--ease-out), background var(--d-base), transform 420ms var(--ease-spring);
+}
+.iv-search-box:hover { background: var(--glass-bg-strong); transform: scale(1.012); }
+.iv-search-box:focus-within {
+  background: var(--glass-bg-strong);
+  box-shadow: var(--glass-edge), 0 0 0 3px rgb(217 107 39 / 0.25), var(--glass-shadow);
+  color: var(--rust-deep);
+}
+.iv-search-box input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--ink);
+  font-size: var(--t-md);
+}
+.iv-search-box button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--taupe-50);
+  color: var(--ink-soft);
+}
+.iv-suggest {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 25;
+  padding: var(--s-2);
+  border: 1px solid var(--edge);
+  border-radius: 20px;
+  background: rgb(253 250 243 / 0.96);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--shadow-float);
+}
+.iv-suggest-head {
+  padding: 6px var(--s-3) 8px;
+  color: var(--ink-faint);
+  font-size: var(--t-xs);
+}
+.iv-suggest-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding: 10px var(--s-3);
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  text-align: left;
+  transition: background var(--d-fast), color var(--d-fast);
+}
+.iv-suggest-item strong { color: var(--ink); font-size: var(--t-md); font-weight: 700; }
+.iv-suggest-item span { color: var(--ink-faint); font-size: var(--t-xs); }
+.iv-suggest-item:hover { background: var(--rust-tint); }
+.iv-suggest-item:hover strong { color: var(--rust-deep); }
+
+/* —— 分节通用头 —— */
+.iv-section { padding-top: var(--s-12); }
+.iv-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+  margin-bottom: var(--s-6);
+}
+.iv-section-head h2 {
+  font-family: var(--font-head);
+  font-size: var(--t-2xl);
+  font-weight: 700;
+  line-height: 1.28;
+  color: var(--ink);
+}
+.iv-section-head p { margin-top: 6px; max-width: 44em; font-size: var(--t-md); }
+
+.iv-outline-meta { display: flex; align-items: center; gap: var(--s-3); flex-wrap: wrap; }
+.iv-progress-pill {
+  padding: 6px var(--s-4);
+  border-radius: var(--r-pill);
+  background: var(--amber-tint);
+  color: var(--amber-text);
+  font-size: var(--t-sm);
+  font-weight: 700;
+}
+.iv-reset-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 var(--s-3);
+  border: 1px solid var(--edge-strong);
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: var(--t-xs);
+  font-weight: 600;
+  transition: background var(--d-fast), color var(--d-fast);
+}
+.iv-reset-check:hover { background: var(--card); color: var(--rust-deep); }
+
+/* —— 通用准备总纲：五张大便签 —— */
+.iv-sticky-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-6);
+  align-items: stretch;
+}
+.iv-sticky {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  padding: 30px var(--s-6) var(--s-6);
+  border: 1px solid var(--edge);
+  border-radius: var(--r-card);
+  background: var(--sticky);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--d-base) var(--ease-out), box-shadow var(--d-base) var(--ease-out);
+}
+.iv-sticky:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); }
+.iv-sticky.tone-paper { background: var(--card); }
+.iv-sticky.tone-sage { background: var(--sage-tint); border-color: var(--sage-line); }
+.iv-sticky.tone-rust { background: #fdf0e6; }
+
+/* 顶部一截半透明和纸胶带，固定便签 */
+.iv-tape {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.5deg);
+  width: 68px;
+  height: 18px;
+  border-radius: 4px;
+  background: rgb(217 107 39 / 0.18);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.45);
+}
+.iv-sticky.tone-sage .iv-tape { background: rgb(91 122 94 / 0.22); }
+.iv-sticky.tone-paper .iv-tape { background: rgb(244 201 93 / 0.45); }
+
+.iv-sticky-head h3 {
+  font-family: var(--font-ui);
+  font-size: var(--t-lg);
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.iv-sticky-head p {
+  margin-top: 4px;
+  color: var(--ink-soft);
+  font-size: var(--t-sm);
+  line-height: 1.55;
+}
+
+.iv-check-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-3);
+}
+.iv-check-list label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+.iv-check-list input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.iv-box {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  border: 1.5px solid var(--taupe-500);
+  border-radius: 6px;
+  background: rgb(255 255 255 / 0.72);
+  color: #fff;
+  transition: background var(--d-fast), border-color var(--d-fast);
+}
+.iv-check-list li.is-checked .iv-box {
+  background: var(--rust-deep);
+  border-color: var(--rust-deep);
+}
+.iv-check-list input:focus-visible + .iv-box {
+  outline: 2px solid var(--rust-deep);
+  outline-offset: 2px;
+}
+.iv-check-copy { display: grid; gap: 2px; min-width: 0; }
+.iv-check-copy strong {
+  color: var(--ink);
+  font-size: var(--t-sm);
+  font-weight: 600;
+  line-height: 1.45;
+}
+.iv-check-copy small {
+  color: var(--ink-faint);
+  font-size: var(--t-xs);
+  line-height: 1.55;
+}
+.iv-check-list li.is-checked .iv-check-copy strong {
+  text-decoration: line-through;
+  color: var(--ink-faint);
+}
+
+/* —— 岗位通用手账本：活页索引 + 横线纸面 —— */
+.iv-notebook-shell {
+  display: grid;
+  gap: var(--s-4);
+}
+.iv-notebook-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+}
+.iv-notebook-tab {
+  position: relative;
+  height: 40px;
+  padding: 0 var(--s-4);
+  border: 1px solid var(--edge);
+  border-radius: var(--r-pill);
+  background: var(--glass-bg);
+  color: var(--ink-soft);
+  font-size: var(--t-sm);
+  font-weight: 600;
+  transition: background var(--d-fast), border-color var(--d-fast), color var(--d-fast), box-shadow var(--d-fast);
+}
+.iv-notebook-tab:hover { background: var(--card); border-color: var(--edge-strong); color: var(--ink); }
+.iv-notebook-tab.is-active {
+  background: var(--rust-tint);
+  border-color: var(--rust);
+  color: var(--rust-deep);
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgb(168 74 20 / 0.10);
+}
+
+.iv-notebook-sheet {
+  position: relative;
+  padding: var(--s-8) var(--s-8) var(--s-8) 44px;
+  border: 1px solid var(--edge);
+  border-radius: var(--r-panel);
+  background-color: var(--card);
+  /* 真实的活页纸横线 + 左侧留白竖线 */
+  background-image:
+    linear-gradient(90deg, transparent 26px, rgb(217 107 39 / 0.16) 26px, rgb(217 107 39 / 0.16) 27px, transparent 27px),
+    repeating-linear-gradient(180deg, transparent 0, transparent 31px, rgb(135 118 95 / 0.10) 31px, rgb(135 118 95 / 0.10) 32px);
+  box-shadow: var(--shadow-card);
+}
+.iv-notebook-intro {
+  padding-bottom: var(--s-5);
+  margin-bottom: var(--s-6);
+  border-bottom: 1px solid var(--edge);
+}
+.iv-notebook-intro h3 {
+  font-family: var(--font-ui);
+  font-size: var(--t-xl);
+  font-weight: 700;
+  color: var(--ink);
+}
+.iv-notebook-intro p {
+  margin-top: 6px;
+  max-width: 58ch;
+  color: var(--ink-soft);
+  font-size: var(--t-base);
+}
+.iv-notebook-cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-6);
+}
+.iv-notebook-block h4 {
+  margin: 0 0 var(--s-3);
+  color: var(--rust-deep);
+  font-size: var(--t-md);
+  font-weight: 700;
+}
+.iv-notebook-block.is-tips h4 { color: var(--sage-text); }
+.iv-notebook-block ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: var(--s-3);
+}
+.iv-notebook-block li {
+  color: var(--ink-soft);
+  font-size: var(--t-md);
+  line-height: 1.65;
+}
+
+/* —— 公司面经筛选栏与记事本卡片 —— */
+.iv-company-summary {
+  color: var(--ink-faint);
+  font-size: var(--t-sm);
+  font-weight: 600;
+}
+.iv-toolbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  padding: var(--s-4) var(--s-5);
+  margin-bottom: var(--s-6);
+  border: 1px solid var(--edge);
+  border-radius: 20px;
+  background: rgb(253 250 243 / 0.78);
+  box-shadow: var(--shadow-card);
+}
+.iv-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+}
+.iv-filter-menu { position: relative; }
+.iv-filter-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  height: 40px;
+  padding: 0 14px 0 16px;
+  border: 1px solid var(--edge-strong);
+  border-radius: var(--r-pill);
+  background: var(--card);
+  color: var(--ink);
+  font-size: var(--t-sm);
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transition: border-color var(--d-fast), background-color var(--d-fast), color var(--d-fast);
+}
+.iv-filter-trigger:hover { border-color: var(--taupe-500); background: #fffdf8; }
+.iv-filter-trigger.is-set {
+  border-color: var(--rust);
+  background: var(--rust-tint);
+  color: var(--rust-deep);
+}
+.iv-filter-caret {
+  flex: none;
+  color: var(--ink-faint);
+  transition: transform var(--d-fast) var(--ease-out), color var(--d-fast);
+}
+.iv-filter-trigger.is-set .iv-filter-caret { color: var(--rust-deep); }
+.iv-filter-caret.is-open { transform: rotate(180deg); }
+
+.iv-filter-popover {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 6px);
+  z-index: 25;
+  min-width: 196px;
+  max-height: 280px;
+  overflow-y: auto;
+  padding: 6px;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  background: rgb(253 250 243 / 0.98);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--shadow-float);
+  display: grid;
+  gap: 2px;
+}
+.iv-filter-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: var(--t-sm);
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+  transition: background var(--d-fast), color var(--d-fast);
+}
+.iv-filter-option:hover { background: var(--paper-deep); color: var(--ink); }
+.iv-filter-option.is-selected {
+  background: var(--rust-tint);
+  color: var(--rust-deep);
+  font-weight: 700;
+}
+.iv-tool-actions { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.iv-tool-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 38px;
+  padding: 0 var(--s-4);
+  border: 1px solid var(--edge-strong);
+  border-radius: var(--r-pill);
+  background: var(--card);
+  color: var(--ink-soft);
+  font-size: var(--t-sm);
+  font-weight: 600;
+  transition: background var(--d-fast), color var(--d-fast);
+}
+.iv-tool-btn:hover { background: var(--paper-deep); color: var(--ink); }
+.iv-tool-btn.is-clear { border-color: var(--rust); color: var(--rust-deep); background: var(--rust-tint); }
+
+.iv-company-list { display: grid; gap: var(--s-6); }
+.iv-company-book {
+  scroll-margin-top: 84px;
+  padding: var(--s-6) var(--s-8);
+  border: 1px solid var(--edge);
+  border-radius: var(--r-panel);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  transition: box-shadow var(--d-base) var(--ease-out), border-color var(--d-base) var(--ease-out);
+}
+.iv-company-book.is-highlighted {
+  border-color: var(--rust);
+  box-shadow: 0 0 0 3px rgb(217 107 39 / 0.22), var(--shadow-lift);
+}
+
+.iv-company-head { display: grid; gap: var(--s-3); margin-bottom: var(--s-4); }
+.iv-company-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.iv-company-title-row h3 {
+  font-family: var(--font-ui);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.iv-company-meta { color: var(--ink-faint); font-size: var(--t-sm); }
+
+/* 面试偏好便签条：无厚左边框，使用暖黄软底和极细暖边 */
+.iv-preference-slip {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px var(--s-4);
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  background: var(--sticky);
+  color: var(--ink-soft);
+  font-size: var(--t-sm);
+  line-height: 1.65;
+}
+.iv-preference-slip svg { flex: none; margin-top: 3px; color: var(--rust-deep); }
+.iv-preference-slip strong { color: var(--ink); font-weight: 700; }
+
+/* 单篇面经：默认折叠的手账条 */
+.iv-record-list { display: grid; gap: var(--s-3); }
+.iv-record {
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  background: var(--paper);
+  overflow: hidden;
+  transition: background var(--d-fast), border-color var(--d-fast);
+}
+.iv-record.is-open { background: #fffdf8; border-color: var(--edge-strong); }
+.iv-record-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding: 14px var(--s-5);
+  border: 0;
+  background: transparent;
+  text-align: left;
+}
+.iv-record-trigger:hover { background: rgb(235 227 212 / 0.45); }
+.iv-record-main { display: grid; gap: 3px; min-width: 0; }
+.iv-record-role { color: var(--ink); font-size: var(--t-base); font-weight: 700; line-height: 1.4; }
+.iv-record-sub { color: var(--ink-faint); font-size: var(--t-xs); line-height: 1.5; }
+.iv-chevron { flex: none; color: var(--ink-faint); transition: transform var(--d-fast) var(--ease-out); }
+.iv-record.is-open .iv-chevron { transform: rotate(180deg); color: var(--rust-deep); }
+
+.iv-record-body {
+  padding: 0 var(--s-5) var(--s-5);
+  border-top: 1px solid var(--edge);
+}
+.iv-record-summary {
+  padding: var(--s-4) 0;
+  color: var(--ink-soft);
+  font-size: var(--t-md);
+  line-height: 1.7;
+}
+.iv-record-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: var(--s-6);
+}
+.iv-record-cols h4 {
+  margin: 0 0 var(--s-2);
+  color: var(--ink);
+  font-size: var(--t-sm);
+  font-weight: 700;
+}
+.iv-record-cols ol, .iv-record-cols ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 8px;
+}
+.iv-record-cols li {
+  color: var(--ink-soft);
+  font-size: var(--t-sm);
+  line-height: 1.65;
+}
+
+.iv-empty {
+  display: grid;
+  justify-items: center;
+  gap: var(--s-3);
+  padding: var(--s-12) var(--s-6);
+  border: 1px solid var(--edge);
+  border-radius: var(--r-panel);
+  background: var(--card);
+  text-align: center;
+  color: var(--ink-faint);
+}
+.iv-empty h3 { font-size: var(--t-lg); font-weight: 700; color: var(--ink); }
+
+.iv-footer {
+  max-width: var(--page);
+  margin: var(--s-16) auto 0;
+  padding: var(--s-6) var(--s-6) var(--s-10);
+  border-top: 1px solid var(--edge);
+  color: var(--ink-faint);
+  font-size: var(--t-xs);
+  line-height: 1.85;
+}
+.iv-footer p { margin: 0 0 6px; }
+.iv-footer strong { margin-right: var(--s-2); color: var(--ink-soft); font-weight: 600; }
+.iv-footer a { color: var(--ink-soft); text-decoration: underline; }
+
+@media (max-width: 1020px) {
+  .iv-sticky-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .iv-notebook-cols { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+  .iv-opener { grid-template-columns: 1fr; gap: var(--s-5); }
+  .iv-workspace, .iv-footer { padding-left: var(--s-5); padding-right: var(--s-5); }
+  .iv-record-cols { grid-template-columns: 1fr; gap: var(--s-4); }
+}
+@media (max-width: 680px) {
+  .iv-workspace, .iv-footer { padding-left: var(--s-4); padding-right: var(--s-4); }
+  .iv-opener { padding: 36px 0 var(--s-6); }
+  .iv-opener h1 { font-size: var(--t-2xl); }
+  .iv-standfirst { font-size: var(--t-base); }
+  .iv-section { padding-top: var(--s-10); }
+  .iv-section-head h2 { font-size: var(--t-xl); }
+  .iv-sticky-grid { grid-template-columns: 1fr; }
+  .iv-notebook-tabs { padding: 0 var(--s-2); }
+  .iv-notebook-tab { height: 38px; padding: 0 var(--s-3); font-size: var(--t-sm); }
+  .iv-notebook-sheet { padding: var(--s-5) var(--s-5) var(--s-5) 36px; }
+  .iv-company-book { padding: var(--s-5); border-radius: 20px; }
+  .iv-filter-menu { position: static; }
+  .iv-filter-popover { left: var(--s-4); right: var(--s-4); top: calc(100% + 6px); min-width: 0; }
+  .iv-record-trigger { padding: 12px var(--s-4); }
+  .iv-record-body { padding: 0 var(--s-4) var(--s-4); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition-duration: 1ms !important; scroll-behavior: auto !important; }
+}

@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { ArrowLeft, FileText, SquareKanban } from 'lucide-react';
+import { ArrowLeft, BookOpen, FileText, SquareKanban } from 'lucide-react';
 
 // 省份方块图：每个省一格，位置大致对应地理方位，不是真实地图
 const PROVINCE_TILES = {
@@ -182,6 +182,7 @@ export default function InsightsApp() {
         <span className="page-name">数据洞察</span>
         <nav className="topbar-nav" aria-label="站内工具">
           <a href={base}><ArrowLeft size={16} aria-hidden="true" /><span>岗位库</span></a>
+          <a href={`${base}interviews/`}><BookOpen size={16} aria-hidden="true" /><span>面试经验</span></a>
           <a href={`${base}resume/`}><FileText size={16} aria-hidden="true" /><span>简历生成器</span></a>
           <a href={`${base}?tab=saved#local-board-guide`}><SquareKanban size={16} aria-hidden="true" /><span>本地看板</span></a>
         </nav>

@@ -146,6 +146,10 @@ h1, h2 { font-weight: 400; }
 .t-banner .r-entry ul{list-style:none;padding-left:.95em;margin-top:.3em}
 .t-banner .r-entry li{position:relative;padding-left:1em}.t-banner .r-entry li::before{content:'';position:absolute;left:0;top:calc(var(--lh)*.5em - .2em);width:.4em;height:.4em;border-radius:50%;background:var(--accent)}
 
+@media (max-width: 1120px) {
+  .rz-actions .rz-board-link span { display: none; }
+  .rz-actions .rz-board-link { width: 38px; padding: 0; justify-content: center; }
+}
 @media (max-width: 900px) {
   .rz-topbar-row { padding: var(--s-2) var(--s-3); gap: var(--s-2); }
   .rz-heading { display: none; }
@@ -162,13 +166,13 @@ h1, h2 { font-weight: 400; }
   [data-pane="edit"] .rz-preview, [data-pane="preview"] .rz-editor { display: none; }
 }
 @media (max-width: 520px) {
-  .rz-topbar-row { padding: var(--s-2); gap: var(--s-2); }
+  .rz-topbar-row { padding: var(--s-2); gap: var(--s-1); }
   .rz-actions { gap: 4px; }
-  /* 加了“本地看板”后 375px 宽放不下，窄屏把图标按钮缩到 32px */
-  .rz-actions button:not(.primary), .rz-actions .rz-board-link { width: 32px; height: 34px; }
-  .rz-actions .primary { height: 34px; padding: 0 var(--s-3); }
+  /* 加了“面试经验”和“本地看板”后 375px 宽放不下，窄屏把图标按钮缩到 30px */
+  .rz-actions button:not(.primary), .rz-actions .rz-board-link { width: 30px; height: 34px; }
+  .rz-actions .primary { height: 34px; padding: 0 var(--s-3); font-size: var(--t-sm); }
   .rz-back-name, .rz-back .brand-seal { display: none; }
-  .rz-back { width: 36px; padding: 0; justify-content: center; }
+  .rz-back { width: 34px; padding: 0; justify-content: center; }
 }
 @media (max-width: 420px) { .rz-grid { grid-template-columns: 1fr; } .rz-templates small { display: none; } }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition-duration: 1ms !important; animation-duration: 1ms !important; } }

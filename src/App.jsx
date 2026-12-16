@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { ArrowUpRight, Bookmark, Building2, ChartColumn, Check, ChevronLeft, ChevronRight, ExternalLink, FileText, GraduationCap, Info, MapPin, Paperclip, Search, SlidersHorizontal, SquareKanban, Ticket, X } from 'lucide-react';
+import { ArrowUpRight, BookOpen, Bookmark, Building2, ChartColumn, Check, ChevronLeft, ChevronRight, ExternalLink, FileText, GraduationCap, Info, MapPin, Paperclip, Search, SlidersHorizontal, SquareKanban, Ticket, X } from 'lucide-react';
 import { fieldValues, hasFieldValue } from './job-fields.mjs';
 import { normalizeIndustry } from './industries.mjs';
 import { detectProfile, hasProfile, mergeDetected } from './recommend/profile.mjs';
@@ -396,6 +396,7 @@ export default function App() {
         <span className="edition num">2026 / 2027 届</span>
         <nav className="topbar-nav" aria-label="站内工具">
           <a href={`${base}insights/`}><ChartColumn size={16} aria-hidden="true" /><span>数据洞察</span></a>
+          <a href={`${base}interviews/`}><BookOpen size={16} aria-hidden="true" /><span>面试经验</span></a>
           <a href={`${base}resume/`}><FileText size={16} aria-hidden="true" /><span>简历生成器</span></a>
           <a href={`${base}?tab=saved#local-board-guide`} onClick={openBoardGuide}><SquareKanban size={16} aria-hidden="true" /><span>本地看板</span></a>
         </nav>
