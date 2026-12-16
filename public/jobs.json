@@ -1,8 +1,1387 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T07:48:30.542Z",
+  "generatedAt": "2026-12-16T13:31:11.616Z",
   "mode": "live",
   "jobs": [
+    {
+      "id": "offer-ext_OTY4NjM=",
+      "company": "航空工业航宇救生装备有限公司",
+      "title": "研发类",
+      "program": "航空工业航宇27届校园招聘",
+      "industry": "机械/制造业",
+      "cities": [
+        "襄阳",
+        "武汉"
+      ],
+      "provinces": [
+        "湖北"
+      ],
+      "locations": [
+        {
+          "city": "襄阳",
+          "province": "湖北"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:25:17+08:00",
+      "source": "重庆大学毕业生就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://www.cqbys.com/campusUnion/view/id/741471/mark/0",
+      "announcementUrl": "https://www.cqbys.com/campusUnion/view/id/741471/mark/0",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4NjQ=",
+      "company": "中建科工集团有限公司",
+      "title": "工程管理",
+      "program": "中建科工27届校园招聘",
+      "industry": "房地产业/建筑业",
+      "cities": [
+        "重庆",
+        "天津",
+        "全国"
+      ],
+      "provinces": [
+        "重庆",
+        "天津"
+      ],
+      "locations": [
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "天津",
+          "province": "天津"
+        },
+        {
+          "city": "全国",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:22:47+08:00",
+      "source": "重庆大学毕业生就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://www.cqbys.com/campusUnion/view/id/741469/mark/0",
+      "announcementUrl": "https://www.cqbys.com/campusUnion/view/id/741469/mark/0",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4NjU=",
+      "company": "中国航空工业集团公司规划设计研究院",
+      "title": "工程师",
+      "program": "航空工业规划总院27届校园招聘",
+      "industry": "房地产业/建筑业",
+      "cities": [
+        "北京"
+      ],
+      "provinces": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "city": "北京",
+          "province": "北京"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:20:21+08:00",
+      "source": "重庆大学毕业生就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://www.cqbys.com/campusUnion/view/id/741468/mark/0",
+      "announcementUrl": "https://www.cqbys.com/campusUnion/view/id/741468/mark/0",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4MTQ=",
+      "company": "昕岛氢能源科技（包头）有限公司",
+      "title": "工程师",
+      "program": "昕岛氢能源2027届校园招聘",
+      "industry": "能源/化工/环保",
+      "cities": [
+        "包头"
+      ],
+      "provinces": [
+        "内蒙古"
+      ],
+      "locations": [
+        {
+          "city": "包头",
+          "province": "内蒙古"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:17:19+08:00",
+      "source": "内农大就业",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/jaw6hUtxsL8gDqJunH8kOA",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4MTU=",
+      "company": "潍坊绿霸化工有限公司",
+      "title": "工程师",
+      "program": "绿霸化工2027秋招",
+      "industry": "能源/化工/环保",
+      "cities": [
+        "潍坊"
+      ],
+      "provinces": [
+        "山东"
+      ],
+      "locations": [
+        {
+          "city": "潍坊",
+          "province": "山东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:15:38+08:00",
+      "source": "内农大就业",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/vEG05WghCnuzwi6kk6KlwA",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4MTc=",
+      "company": "中溶新能源（可克达拉）有限公司",
+      "title": "人事/行政、销售",
+      "program": "中溶新能源2027校招",
+      "industry": "能源/化工/环保",
+      "cities": [
+        "伊宁"
+      ],
+      "provinces": [],
+      "locations": [
+        {
+          "city": "伊宁",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:13:27+08:00",
+      "source": "内农大就业",
+      "sourceUrl": null,
+      "applyUrl": "http://www.zhrtech.com/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/50cgYLtAbemIs5S3DwM7RA",
+      "verification": "unverified",
+      "family": "销售/市场、职能"
+    },
+    {
+      "id": "offer-ext_OTY4MTg=",
+      "company": "乌兰察布市正利商贸有限责任公司",
+      "title": "市场、工程师",
+      "program": "正利商贸2027秋招",
+      "industry": "贸易/批发/零售",
+      "cities": [
+        "乌兰察布"
+      ],
+      "provinces": [
+        "内蒙古"
+      ],
+      "locations": [
+        {
+          "city": "乌兰察布",
+          "province": "内蒙古"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:09:17+08:00",
+      "source": "内农大就业",
+      "sourceUrl": null,
+      "applyUrl": "https://www.nmbys.cn/companydetail/view/id/454303",
+      "announcementUrl": "https://mp.weixin.qq.com/s/RnspC4jXlA6s22rkB7asBQ",
+      "verification": "unverified",
+      "family": "销售/市场、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4MTk=",
+      "company": "比亚迪股份有限公司",
+      "title": "机械类、工程师",
+      "program": "消费电子团队2027届全球校园招聘",
+      "industry": "汽车制造/维修/零配件",
+      "cities": [
+        "成都"
+      ],
+      "provinces": [
+        "四川"
+      ],
+      "locations": [
+        {
+          "city": "成都",
+          "province": "四川"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:06:52+08:00",
+      "source": "比亚迪招聘",
+      "sourceUrl": null,
+      "applyUrl": "https://job.byd.com/portal/pc/#/home",
+      "announcementUrl": "https://mp.weixin.qq.com/s/DeGayVgGAnu4Fy3K6AztBA",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4MjA=",
+      "company": "思库（浙江）文化传播有限公司",
+      "title": "管培生",
+      "program": "思库传播2027届校园招聘管培生专场",
+      "industry": "文化/传媒/广告/体育",
+      "cities": [
+        "杭州"
+      ],
+      "provinces": [
+        "浙江"
+      ],
+      "locations": [
+        {
+          "city": "杭州",
+          "province": "浙江"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:06:21+08:00",
+      "source": "THINKPARK思库传播",
+      "sourceUrl": null,
+      "applyUrl": "https://app135149.dingtalkoxm.com/campus-recruitment/ding-pay-etz5qhj4/100000708?locale=zh-CN#/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/lWw-4wIZ4RlVVT2V0u0s5A",
+      "verification": "unverified",
+      "family": "管培生"
+    },
+    {
+      "id": "offer-ext_OTY4MjE=",
+      "company": "天银金融租赁股份有限公司",
+      "title": "市场",
+      "program": "天银金融租赁股份有限公司27校园招聘",
+      "industry": "金融业",
+      "cities": [
+        "天津"
+      ],
+      "provinces": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "city": "天津",
+          "province": "天津"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": "2027-01-03",
+      "updatedAt": "2026-12-16T16:05:33+08:00",
+      "source": "天银金融租赁",
+      "sourceUrl": null,
+      "applyUrl": "https://mp.weixin.qq.com/s/rUzEShqHiTu3b2BGzW0v5w?scene=1",
+      "announcementUrl": "https://mp.weixin.qq.com/s/rUzEShqHiTu3b2BGzW0v5w?scene=1",
+      "verification": "unverified",
+      "family": "销售/市场"
+    },
+    {
+      "id": "offer-ext_OTY4MjI=",
+      "company": "中信建筑设计研究总院有限公司",
+      "title": "设计",
+      "program": "中信设计2027届校园招聘",
+      "industry": "房地产业/建筑业",
+      "cities": [
+        "武汉"
+      ],
+      "provinces": [
+        "湖北"
+      ],
+      "locations": [
+        {
+          "city": "武汉",
+          "province": "湖北"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:03:15+08:00",
+      "source": "中信建筑设计研究总院",
+      "sourceUrl": null,
+      "applyUrl": "https://citicdesign.zhiye.com/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/HL2SUJ2MdPCx0OQTnGTJfg",
+      "verification": "unverified",
+      "family": "设计"
+    },
+    {
+      "id": "offer-ext_OTY4MjM=",
+      "company": "西安维帆科技有限公司",
+      "title": "运营",
+      "program": "西安维帆科技有限公司2027届校园招聘",
+      "industry": "贸易/批发/零售",
+      "cities": [
+        "西安"
+      ],
+      "provinces": [
+        "陕西"
+      ],
+      "locations": [
+        {
+          "city": "西安",
+          "province": "陕西"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:02:49+08:00",
+      "source": "陕西理工大学微就业",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/8qgnmQRxEhbtqgq7LQQZcQ",
+      "verification": "unverified",
+      "family": "运营"
+    },
+    {
+      "id": "offer-ext_OTY4MjQ=",
+      "company": "江苏时代未来能源科技有限公司",
+      "title": "人事/行政、销售、市场、项目管理、工程师、硬件",
+      "program": "时代未来能源2027届校园招聘",
+      "industry": "能源/化工/环保",
+      "cities": [
+        "苏州"
+      ],
+      "provinces": [
+        "江苏"
+      ],
+      "locations": [
+        {
+          "city": "苏州",
+          "province": "江苏"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T16:01:09+08:00",
+      "source": "苏州启迪",
+      "sourceUrl": null,
+      "applyUrl": "https://ultura-charging.catl.com/campus-recruitment",
+      "announcementUrl": "https://mp.weixin.qq.com/s/6KuCP2ZZ7kKmRV0ib1MIoA",
+      "verification": "unverified",
+      "family": "硬件/嵌入式、销售/市场、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4MTY=",
+      "company": "重庆允公光电科技有限公司",
+      "title": "销售、市场、工程师",
+      "program": "重庆允公光电2027校园招聘",
+      "industry": "机械/制造业",
+      "cities": [
+        "重庆"
+      ],
+      "provinces": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "city": "重庆",
+          "province": "重庆"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:59:51+08:00",
+      "source": "内农大就业",
+      "sourceUrl": null,
+      "applyUrl": "http://www.nkcrystal.com/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/nrxG-ZEMPqMYaQvN8ag-oA",
+      "verification": "unverified",
+      "family": "销售/市场、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4MjU=",
+      "company": "上海新时达电气股份有限公司",
+      "title": "设计、工程师、硬件",
+      "program": "新时达27届秋招补录",
+      "industry": "机械/制造业",
+      "cities": [
+        "上海",
+        "深圳"
+      ],
+      "provinces": [
+        "上海",
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "深圳",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招补招",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:59:09+08:00",
+      "source": "新时达招聘",
+      "sourceUrl": null,
+      "applyUrl": "https://maker.haier.net/client/campus/customizedptjobs/id/84.html",
+      "announcementUrl": "https://mp.weixin.qq.com/s/0IHJk2TIWawx4D6wSBQk1A",
+      "verification": "unverified",
+      "family": "硬件/嵌入式、设计、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4MjY=",
+      "company": "广东祥凯国际物流有限公司",
+      "title": "销售、客服、市场",
+      "program": "广东祥凯国际物流有限公司2027校招",
+      "industry": "交通/物流/仓储",
+      "cities": [
+        "佛山",
+        "海外"
+      ],
+      "provinces": [
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "佛山",
+          "province": "广东"
+        },
+        {
+          "city": "海外",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:58:29+08:00",
+      "source": "广西师大就业指导中心",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/_Dnvbnj3KsDpZNHUHV0g0Q",
+      "verification": "unverified",
+      "family": "销售/市场、职能"
+    },
+    {
+      "id": "offer-ext_OTY4NjI=",
+      "company": "中国船舶集团有限公司第七〇八研究所",
+      "title": "研发类",
+      "program": "中船七〇八所27届校园招聘",
+      "industry": "机械/制造业",
+      "cities": [
+        "上海"
+      ],
+      "provinces": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "city": "上海",
+          "province": "上海"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:56:38+08:00",
+      "source": "重庆大学毕业生就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://www.cqbys.com/campusUnion/view/id/741472/mark/0",
+      "announcementUrl": "https://www.cqbys.com/campusUnion/view/id/741472/mark/0",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4Mjc=",
+      "company": "兰州顶津食品有限公司",
+      "title": "人事/行政、工程师",
+      "program": "兰州顶津食品有限公司2027校招",
+      "industry": "快速消费品",
+      "cities": [
+        "兰州"
+      ],
+      "provinces": [
+        "甘肃"
+      ],
+      "locations": [
+        {
+          "city": "兰州",
+          "province": "甘肃"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:56:36+08:00",
+      "source": "内农大就业",
+      "sourceUrl": null,
+      "applyUrl": "https://job.ncss.cn/student/m/jobs/b6a23dd5c80d4e70b0344a628eba4a4d/corp.html",
+      "announcementUrl": "https://mp.weixin.qq.com/s/yyZN1JWvpN1VVfio4MgHKw",
+      "verification": "unverified",
+      "family": "职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4Mjg=",
+      "company": "江苏海新船务重工有限公司",
+      "title": "管培生、人事/行政、财务/审计/税务",
+      "program": "江苏海新船务重工有限公司2027校招",
+      "industry": "机械/制造业",
+      "cities": [
+        "南通"
+      ],
+      "provinces": [
+        "江苏"
+      ],
+      "locations": [
+        {
+          "city": "南通",
+          "province": "江苏"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:55:26+08:00",
+      "source": "内农大就业",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/ROuZkssCLM5wgAlMfR-JOg",
+      "verification": "unverified",
+      "family": "金融/财务、管培生、职能"
+    },
+    {
+      "id": "offer-ext_OTY4NjA=",
+      "company": "广州市校招易人力资源有限公司",
+      "title": "设计",
+      "program": "广州市校招易人力资源有限公司2026年校园招聘",
+      "industry": "人力资源服务",
+      "cities": [
+        "广州"
+      ],
+      "provinces": [
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "广州",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:52:58+08:00",
+      "source": "广东金融学院大学生就业指导中心就业网",
+      "sourceUrl": null,
+      "applyUrl": "https://jy.gduf.edu.cn/web/Index/job-detail?id=142077",
+      "announcementUrl": "https://jy.gduf.edu.cn/web/Index/job-detail?id=142077",
+      "verification": "unverified",
+      "family": "设计"
+    },
+    {
+      "id": "offer-ext_OTY4Mjk=",
+      "company": "比亚迪股份有限公司",
+      "title": "人事/行政、法务合规、运营、项目管理、其他职位",
+      "program": "后勤运营团队2027届全球校园招聘",
+      "industry": "汽车制造/维修/零配件",
+      "cities": [
+        "深圳",
+        "惠州",
+        "汕尾",
+        "郑州",
+        "济南",
+        "常州",
+        "绍兴",
+        "合肥",
+        "芜湖",
+        "长沙"
+      ],
+      "provinces": [
+        "广东",
+        "河南",
+        "山东",
+        "江苏",
+        "浙江",
+        "安徽",
+        "湖南"
+      ],
+      "locations": [
+        {
+          "city": "深圳",
+          "province": "广东"
+        },
+        {
+          "city": "惠州",
+          "province": "广东"
+        },
+        {
+          "city": "汕尾",
+          "province": "广东"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "济南",
+          "province": "山东"
+        },
+        {
+          "city": "常州",
+          "province": "江苏"
+        },
+        {
+          "city": "绍兴",
+          "province": "浙江"
+        },
+        {
+          "city": "合肥",
+          "province": "安徽"
+        },
+        {
+          "city": "芜湖",
+          "province": "安徽"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:52:49+08:00",
+      "source": "比亚迪招聘",
+      "sourceUrl": null,
+      "applyUrl": "https://job.byd.com/portal/pc/#/home",
+      "announcementUrl": "https://mp.weixin.qq.com/s/3q0M24WJeXeVZt93UR_adg",
+      "verification": "unverified",
+      "family": "运营、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4NTg=",
+      "company": "陕西有色智纳慧材新材料有限公司",
+      "title": "研发类",
+      "program": "陕西有色智纳慧材新材料有限公司2026年校园招聘",
+      "industry": "能源/化工/环保",
+      "cities": [
+        "长沙"
+      ],
+      "provinces": [
+        "湖南"
+      ],
+      "locations": [
+        {
+          "city": "长沙",
+          "province": "湖南"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:50:59+08:00",
+      "source": "陕西人才公共服务网",
+      "sourceUrl": null,
+      "applyUrl": "https://ideal.51job.com/youserzhinahui",
+      "announcementUrl": "https://www.snhrm.com/news/2130828550897979393",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4MzA=",
+      "company": "南通中集太平洋海洋工程有限公司",
+      "title": "IT技术",
+      "program": "南通中集太平洋海洋工程有限公司2027届校园招聘",
+      "industry": "机械/制造业",
+      "cities": [
+        "南通"
+      ],
+      "provinces": [
+        "江苏"
+      ],
+      "locations": [
+        {
+          "city": "南通",
+          "province": "江苏"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:50:58+08:00",
+      "source": "兰州交通大学就业平台",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/_1Ui8gPgzt8u_KrS8XgDcw",
+      "verification": "unverified",
+      "family": "软件开发（综合）"
+    },
+    {
+      "id": "offer-ext_OTY4MzE=",
+      "company": "山西北方兴安化学工业有限公司",
+      "title": "机械类、研发类",
+      "program": "山西北方兴安化学工业有限公司2027届校园招聘",
+      "industry": "能源/化工/环保",
+      "cities": [
+        "太原"
+      ],
+      "provinces": [
+        "山西"
+      ],
+      "locations": [
+        {
+          "city": "太原",
+          "province": "山西"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:50:26+08:00",
+      "source": "北京化工大学研究生职业发展中心",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/Dja-TiVnemKmUse6kYA_eg",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4MzI=",
+      "company": "江西省建工集团有限责任公司",
+      "title": "人事/行政、财务/审计/税务、工程师",
+      "program": "江西省建工集团有限责任公司2027年校园招聘（第一批次）",
+      "industry": "房地产业/建筑业",
+      "cities": [
+        "全国"
+      ],
+      "provinces": [],
+      "locations": [
+        {
+          "city": "全国",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": "2026-12-21",
+      "updatedAt": "2026-12-16T15:50:01+08:00",
+      "source": "江西国资",
+      "sourceUrl": null,
+      "applyUrl": "https://www.jxrcfw.com/exam/list",
+      "announcementUrl": "https://mp.weixin.qq.com/s/kRdrSDGiFsUyVHkOw2uprw",
+      "verification": "unverified",
+      "family": "金融/财务、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4NTk=",
+      "company": "晟通科技集团有限公司",
+      "title": "人事/行政、财务/审计/税务、市场、工程师、供应链",
+      "program": "晟通集团27届校园招聘",
+      "industry": "机械/制造业",
+      "cities": [
+        "长沙"
+      ],
+      "provinces": [
+        "湖南"
+      ],
+      "locations": [
+        {
+          "city": "长沙",
+          "province": "湖南"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:45:49+08:00",
+      "source": "合肥工业大学就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://job.hfu.edu.cn/2026/1214/c733a52988/page.htm",
+      "announcementUrl": "https://job.hfu.edu.cn/2026/1214/c733a52988/page.htm",
+      "verification": "unverified",
+      "family": "金融/财务、销售/市场、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4NjY=",
+      "company": "深圳市创客工场科技有限公司",
+      "title": "管培生、工程师、设计、销售、研发类",
+      "program": "xTool2027届校园招聘",
+      "industry": "智能硬件",
+      "cities": [
+        "深圳"
+      ],
+      "provinces": [
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "深圳",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:45:32+08:00",
+      "source": "小红书（xTool招聘）",
+      "sourceUrl": null,
+      "applyUrl": "https://www.xiaohongshu.com/explore/6b209e84000000000b03bbf3?xsec_source=app_share&xsec_token=CBSIELwVEVQgqgqvhBYdx5SVK8_QtXJKLJZjXX2o3AtVk%3D",
+      "announcementUrl": "https://www.xiaohongshu.com/explore/6b209e84000000000b03bbf3?xsec_source=app_share&xsec_token=CBSIELwVEVQgqgqvhBYdx5SVK8_QtXJKLJZjXX2o3AtVk%3D",
+      "verification": "unverified",
+      "family": "设计、销售/市场、管培生、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4Njc=",
+      "company": "京东物流供应链有限公司",
+      "title": "运营、项目管理",
+      "program": "京东物流2027届校园招聘",
+      "industry": "交通/物流/仓储",
+      "cities": [
+        "兰州",
+        "杭州",
+        "合肥",
+        "北京",
+        "西安",
+        "成都",
+        "郑州",
+        "南宁"
+      ],
+      "provinces": [
+        "甘肃",
+        "浙江",
+        "安徽",
+        "北京",
+        "陕西",
+        "四川",
+        "河南",
+        "广西"
+      ],
+      "locations": [
+        {
+          "city": "兰州",
+          "province": "甘肃"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "合肥",
+          "province": "安徽"
+        },
+        {
+          "city": "北京",
+          "province": "北京"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "南宁",
+          "province": "广西"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:44:19+08:00",
+      "source": "微信公众号（京东招聘）",
+      "sourceUrl": null,
+      "applyUrl": "https://campus.jd.com/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/4hDfoJ0FOMexAgyJQhUaeA",
+      "verification": "unverified",
+      "family": "运营、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4Njg=",
+      "company": "山东创新精密科技有限公司",
+      "title": "工程师、销售、研发类",
+      "program": "山东创新精密科技2026年校园招聘",
+      "industry": "机械/制造业",
+      "cities": [
+        "滨州"
+      ],
+      "provinces": [
+        "山东"
+      ],
+      "locations": [
+        {
+          "city": "滨州",
+          "province": "山东"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:43:17+08:00",
+      "source": "微信公众号（创新精密）",
+      "sourceUrl": null,
+      "applyUrl": "https://mp.weixin.qq.com/s/u5brYv8tYNnPzn6nj7E7sA",
+      "announcementUrl": "https://mp.weixin.qq.com/s/u5brYv8tYNnPzn6nj7E7sA",
+      "verification": "unverified",
+      "family": "销售/市场、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4Njk=",
+      "company": "奕行智能科技（广州）有限公司",
+      "title": "工程师",
+      "program": "奕行智能2027届校园招聘",
+      "industry": "通信/电子/半导体",
+      "cities": [
+        "北京",
+        "上海",
+        "杭州",
+        "深圳",
+        "南京",
+        "广州"
+      ],
+      "provinces": [
+        "北京",
+        "上海",
+        "浙江",
+        "广东",
+        "江苏"
+      ],
+      "locations": [
+        {
+          "city": "北京",
+          "province": "北京"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "深圳",
+          "province": "广东"
+        },
+        {
+          "city": "南京",
+          "province": "江苏"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:41:12+08:00",
+      "source": "小红书（奕行智能EVAS）",
+      "sourceUrl": null,
+      "applyUrl": "https://www.xiaohongshu.com/explore/6b20f2430000000026012021?xsec_source=app_share&xsec_token=CBSIELwVEVQgqgqvhBYdx5SSfMXkGTRNEoFL9Dm6jtIaY%3D",
+      "announcementUrl": "https://www.xiaohongshu.com/explore/6b20f2430000000026012021?xsec_source=app_share&xsec_token=CBSIELwVEVQgqgqvhBYdx5SSfMXkGTRNEoFL9Dm6jtIaY%3D",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4NzA=",
+      "company": "深圳雷特网络科技有限公司",
+      "title": "管培生",
+      "program": "雷特科技2027届校园招聘",
+      "industry": "贸易/批发/零售",
+      "cities": [
+        "长沙"
+      ],
+      "provinces": [
+        "湖南"
+      ],
+      "locations": [
+        {
+          "city": "长沙",
+          "province": "湖南"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:39:37+08:00",
+      "source": "小红书（雷特科技-招生办）",
+      "sourceUrl": null,
+      "applyUrl": "https://www.xiaohongshu.com/explore/6b17bd5400000000130044fd?xsec_source=app_share&xsec_token=CBsbRYgEpgGj8OFzd_wI1oae1ZM0OQxekIgEEtmXhXz8E%3D",
+      "announcementUrl": "https://www.xiaohongshu.com/explore/6b17bd5400000000130044fd?xsec_source=app_share&xsec_token=CBsbRYgEpgGj8OFzd_wI1oae1ZM0OQxekIgEEtmXhXz8E%3D",
+      "verification": "unverified",
+      "family": "管培生"
+    },
+    {
+      "id": "offer-ext_OTY4NzE=",
+      "company": "陕西中能卓业应急产业有限责任公司",
+      "title": "其他职位",
+      "program": "陕西中能卓业应急产业有限责任公司2026年校园招聘",
+      "industry": "商务服务业",
+      "cities": [
+        "全国"
+      ],
+      "provinces": [],
+      "locations": [
+        {
+          "city": "全国",
+          "province": null
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:38:16+08:00",
+      "source": "陕西人才网",
+      "sourceUrl": null,
+      "applyUrl": "https://www.snhrm.com/news/2132358068733333506",
+      "announcementUrl": "https://www.snhrm.com/news/2132358068733333506",
+      "verification": "unverified",
+      "family": "其他"
+    },
+    {
+      "id": "offer-ext_OTY4NzI=",
+      "company": "山东省水利勘测设计院有限公司",
+      "title": "设计、财务/审计/税务、运营、工程师",
+      "program": "山东省水利勘测设计院有限公司2027届校园招聘",
+      "industry": "房地产业/建筑业",
+      "cities": [
+        "济南"
+      ],
+      "provinces": [
+        "山东"
+      ],
+      "locations": [
+        {
+          "city": "济南",
+          "province": "山东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": "2026-12-25",
+      "updatedAt": "2026-12-16T15:32:55+08:00",
+      "source": "山东省人民政府国有资产监督管理委员会官网",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "http://gzw.shandong.gov.cn/articles/ch00223/202612/2dd8718a-49af-4a56-b58b-02577e598444.html",
+      "verification": "unverified",
+      "family": "运营、设计、金融/财务、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4NzM=",
+      "company": "康方生物科技（开曼）有限公司",
+      "title": "财务/审计/税务",
+      "program": "康方生物2027届校园招聘",
+      "industry": "医疗/医药/生物",
+      "cities": [
+        "中山"
+      ],
+      "provinces": [
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "中山",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:29:35+08:00",
+      "source": "康方生物招聘微信公众号",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/6vP6d_STTV2KHNNGdYoVmA",
+      "verification": "unverified",
+      "family": "金融/财务"
+    },
+    {
+      "id": "offer-ext_OTY4NzQ=",
+      "company": "大连市教育局局属学校",
+      "title": "讲师",
+      "program": "大连市教育局局属学校2027届校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "大连"
+      ],
+      "provinces": [
+        "辽宁"
+      ],
+      "locations": [
+        {
+          "city": "大连",
+          "province": "辽宁"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": "2026-12-22",
+      "updatedAt": "2026-12-16T15:27:19+08:00",
+      "source": "大连市人力资源和社会保障局官网",
+      "sourceUrl": null,
+      "applyUrl": "https://rsj.dl.gov.cn/art/2026/12/11/art_4341_2547108.html",
+      "announcementUrl": "https://rsj.dl.gov.cn/art/2026/12/11/art_4341_2547108.html",
+      "verification": "unverified",
+      "family": "教育"
+    },
+    {
+      "id": "offer-ext_OTY4NzU=",
+      "company": "北京丽泽国际学校",
+      "title": "讲师",
+      "program": "北京丽泽国际学校2027届校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "北京"
+      ],
+      "provinces": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "city": "北京",
+          "province": "北京"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": "2027-08-31",
+      "updatedAt": "2026-12-16T15:22:46+08:00",
+      "source": "微信公众号",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/GMKx-Ov6B04_VbAF4jQL_A",
+      "verification": "unverified",
+      "family": "教育"
+    },
+    {
+      "id": "offer-ext_OTY4Nzc=",
+      "company": "长沙市芙蓉区新东方教育培训学校有限责任公司",
+      "title": "讲师",
+      "program": "长沙新东方2026年校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "长沙"
+      ],
+      "provinces": [
+        "湖南"
+      ],
+      "locations": [
+        {
+          "city": "长沙",
+          "province": "湖南"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:17:31+08:00",
+      "source": "微信公众号",
+      "sourceUrl": null,
+      "applyUrl": "https://mp.weixin.qq.com/s/5MWx7MiUgZBBSUWIMgB_zw",
+      "announcementUrl": "https://mp.weixin.qq.com/s/5MWx7MiUgZBBSUWIMgB_zw",
+      "verification": "unverified",
+      "family": "教育"
+    },
+    {
+      "id": "offer-ext_OTY4Nzg=",
+      "company": "肇庆市城建投资开发集团有限公司",
+      "title": "工程管理",
+      "program": "肇庆市城建投资开发集团有限公司2027届校园招聘",
+      "industry": "房地产业/建筑业",
+      "cities": [
+        "肇庆"
+      ],
+      "provinces": [
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "肇庆",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": "2026-12-31",
+      "updatedAt": "2026-12-16T15:14:02+08:00",
+      "source": "微信公众号",
+      "sourceUrl": null,
+      "applyUrl": "https://mp.weixin.qq.com/s/knA-3vPRMI0efrZ_LNL2xw",
+      "announcementUrl": "https://mp.weixin.qq.com/s/knA-3vPRMI0efrZ_LNL2xw",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4Nzk=",
+      "company": "网联清算有限公司",
+      "title": "IT技术、其他职位、工程师",
+      "program": "网联清算有限公司2027届校园招聘",
+      "industry": "金融业",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "provinces": [
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "city": "北京",
+          "province": "北京"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": "2027-01-04",
+      "updatedAt": "2026-12-16T15:11:07+08:00",
+      "source": "华中科技大学就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://nucc.zhaopin.com/",
+      "announcementUrl": "https://job.hust.edu.cn/zpinfo1/2474961.htm",
+      "verification": "unverified",
+      "family": "软件开发（综合）、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTY4ODA=",
+      "company": "斐意特（北京）管理咨询有限公司",
+      "title": "其他职位",
+      "program": "斐意特（北京）管理咨询有限公司27届校园招聘",
+      "industry": "人力资源服务",
+      "cities": [
+        "北京"
+      ],
+      "provinces": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "city": "北京",
+          "province": "北京"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:10:20+08:00",
+      "source": "天津科技大学就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://www.offerxiansheng.com/copy%E2%80%91email?email=career@fittconsulting.com",
+      "announcementUrl": "https://jy.tust.edu.cn/correcruit/content/id/47111.html",
+      "verification": "unverified",
+      "family": "其他"
+    },
+    {
+      "id": "offer-ext_OTY4ODE=",
+      "company": "北京京督府学科技有限公司",
+      "title": "辅导老师",
+      "program": "北京京督府学科技有限公司2027届校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "北京"
+      ],
+      "provinces": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "city": "北京",
+          "province": "北京"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:08:58+08:00",
+      "source": "天津商业大学就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://v.wjx.cn/vm/ex6ZnNR.aspx#",
+      "announcementUrl": "https://career.tjcu.edu.cn/correcruit/content/id/14702.html",
+      "verification": "unverified",
+      "family": "教育"
+    },
+    {
+      "id": "offer-ext_OTY4ODI=",
+      "company": "含山百方云科技有限公司",
+      "title": "其他职位",
+      "program": "含山百方云科技有限公司2026年校园招聘",
+      "industry": "IT/互联网/游戏",
+      "cities": [
+        "滁州",
+        "济南",
+        "盐城"
+      ],
+      "provinces": [
+        "安徽",
+        "山东",
+        "江苏"
+      ],
+      "locations": [
+        {
+          "city": "滁州",
+          "province": "安徽"
+        },
+        {
+          "city": "济南",
+          "province": "山东"
+        },
+        {
+          "city": "盐城",
+          "province": "江苏"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-16T15:06:04+08:00",
+      "source": "淮北师范大学就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://jyzd.chnu.edu.cn/xsfw/gwxx/content_157358",
+      "announcementUrl": "https://jyzd.chnu.edu.cn/xsfw/gwxx/content_157358",
+      "verification": "unverified",
+      "family": "其他"
+    },
     {
       "id": "offer-ext_OTU0MTA=",
       "company": "中国人民财产保险股份有限公司上海市分公司",
@@ -138490,7 +139869,7 @@
       "cohort": "2027届、2026届",
       "batch": "秋招专场",
       "deadline": null,
-      "updatedAt": "2026-11-23T14:11:05+08:00",
+      "updatedAt": "2026-12-14T09:35:27+08:00",
       "source": "手动导入",
       "sourceUrl": null,
       "applyUrl": "https://sokon.zhiye.com/campus/jobs",
@@ -248849,7 +250228,7 @@
       "cohort": "2027届、2026届",
       "batch": "秋招专场",
       "deadline": null,
-      "updatedAt": "2026-10-10T14:50:53+08:00",
+      "updatedAt": "2026-12-11T14:10:37+08:00",
       "source": "手动导入",
       "sourceUrl": null,
       "applyUrl": "https://pensun.zhiye.com/campus/jobs",
@@ -248879,7 +250258,7 @@
       "cohort": "2026届、2027届",
       "batch": "秋招专场",
       "deadline": null,
-      "updatedAt": "2026-10-10T14:50:53+08:00",
+      "updatedAt": "2026-12-11T14:10:37+08:00",
       "source": "手动导入",
       "sourceUrl": null,
       "applyUrl": "https://pensun.zhiye.com/campus/jobs",
@@ -340254,7 +341633,7 @@
       "cohort": "2027届",
       "batch": "秋招专场",
       "deadline": null,
-      "updatedAt": "2026-09-02T11:35:41+08:00",
+      "updatedAt": "2026-12-15T10:55:31+08:00",
       "source": "手动导入",
       "sourceUrl": null,
       "applyUrl": "https://aispeech.zhiye.com/campus/jobs",
