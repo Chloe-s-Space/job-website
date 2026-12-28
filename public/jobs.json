@@ -1,8 +1,1678 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:54:59.638Z",
+  "generatedAt": "2026-12-28T09:53:45.024Z",
   "mode": "live",
   "jobs": [
+    {
+      "id": "offer-ext_OTcyODQ=",
+      "company": "江苏悦达集团有限公司",
+      "title": "人事/行政、销售、财务/审计/税务、其他职位、市场、运营、研发类、工程师、供应链",
+      "program": "悦达集团2027届校园招聘",
+      "industry": "耐用消费品",
+      "cities": [
+        "盐城",
+        "上海"
+      ],
+      "provinces": [
+        "江苏",
+        "上海"
+      ],
+      "locations": [
+        {
+          "city": "盐城",
+          "province": "江苏"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:47:36+08:00",
+      "source": "悦达集团官网",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://www.yueda.com/info/4042",
+      "verification": "unverified",
+      "family": "运营、金融/财务、销售/市场、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTcyODE=",
+      "company": "中国对外贸易中心集团有限公司",
+      "title": "人工智能、IT技术、法务合规、其他职位、工程管理、供应链、物流管理",
+      "program": "外贸中心集团2027届校园招聘",
+      "industry": "商务服务业",
+      "cities": [
+        "广州"
+      ],
+      "provinces": [
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "广州",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:25:32+08:00",
+      "source": "中国对外贸易中心",
+      "sourceUrl": null,
+      "applyUrl": "https://zp.cftc.org.cn/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/Ghs-luE4zF89OR64nmNBzw",
+      "verification": "unverified",
+      "family": "算法、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTcyODM=",
+      "company": "东方通信股份有限公司",
+      "title": "人工智能、IT技术、研发类、工程师",
+      "program": "东方通信2026年校园招聘",
+      "industry": "通信/电子/半导体",
+      "cities": [
+        "杭州"
+      ],
+      "provinces": [
+        "浙江"
+      ],
+      "locations": [
+        {
+          "city": "杭州",
+          "province": "浙江"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:24:06+08:00",
+      "source": "东方通信招聘公众号",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/lfr-upXrRtjkubM-kosG3A",
+      "verification": "unverified",
+      "family": "算法、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTcyODY=",
+      "company": "武汉烽火富华电气有限责任公司",
+      "title": "工程师、硬件",
+      "program": "烽火富华2026年校园招聘",
+      "industry": "新能源",
+      "cities": [
+        "武汉"
+      ],
+      "provinces": [
+        "湖北"
+      ],
+      "locations": [
+        {
+          "city": "武汉",
+          "province": "湖北"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:20:20+08:00",
+      "source": "服务号・烽火富华",
+      "sourceUrl": null,
+      "applyUrl": "https://mp.weixin.qq.com/s/KDtNtd7obyR0DOu49B6d3w",
+      "announcementUrl": "https://mp.weixin.qq.com/s/KDtNtd7obyR0DOu49B6d3w",
+      "verification": "unverified",
+      "family": "硬件/嵌入式、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTcyODc=",
+      "company": "苏州明纬科技有限公司",
+      "title": "研发类、工程师",
+      "program": "苏州明纬2027届校园招聘",
+      "industry": "通信/电子/半导体",
+      "cities": [
+        "苏州"
+      ],
+      "provinces": [
+        "江苏"
+      ],
+      "locations": [
+        {
+          "city": "苏州",
+          "province": "江苏"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:19:07+08:00",
+      "source": "苏州明纬科技有限公司公众号",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/PhLr-EJB3NaJnWwwphiO-Q",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTcyODg=",
+      "company": "北京捌玖万亿科技有限公司",
+      "title": "设计、人事/行政、运营、研发类、工程师、策划",
+      "program": "89Trillion2027届校园招聘",
+      "industry": "IT/互联网/游戏",
+      "cities": [
+        "北京"
+      ],
+      "provinces": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "city": "北京",
+          "province": "北京"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:15:41+08:00",
+      "source": "89Trillion公众号",
+      "sourceUrl": null,
+      "applyUrl": "https://mp.weixin.qq.com/s/5tb1ABBFpcX2va2joQQnFQ",
+      "announcementUrl": "https://mp.weixin.qq.com/s/5tb1ABBFpcX2va2joQQnFQ",
+      "verification": "unverified",
+      "family": "运营、设计、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTcyOTA=",
+      "company": "江苏银宝控股集团有限公司",
+      "title": "IT技术、财务/审计/税务、法务合规、其他职位、工程管理、项目管理",
+      "program": "银宝集团2027届校园招聘",
+      "industry": "农林牧渔",
+      "cities": [
+        "盐城"
+      ],
+      "provinces": [
+        "江苏"
+      ],
+      "locations": [
+        {
+          "city": "盐城",
+          "province": "江苏"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:12:02+08:00",
+      "source": "盐城市国资委官网",
+      "sourceUrl": null,
+      "applyUrl": "https://v.wjx.cn/vm/PfDeqWt.aspx#",
+      "announcementUrl": "https://jsycgzw.yancheng.gov.cn/art/2026/12/23/art_522_4477764.html",
+      "verification": "unverified",
+      "family": "软件开发（综合）、金融/财务、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTcyOTE=",
+      "company": "杭州海康机器人股份有限公司",
+      "title": "人工智能、IT技术、销售、工程师、硬件",
+      "program": "海康机器人2027届校园招聘",
+      "industry": "智能硬件",
+      "cities": [
+        "杭州",
+        "天津",
+        "厦门",
+        "武汉",
+        "重庆",
+        "长春",
+        "沈阳",
+        "南京",
+        "成都",
+        "苏州"
+      ],
+      "provinces": [
+        "浙江",
+        "天津",
+        "福建",
+        "湖北",
+        "重庆",
+        "吉林",
+        "辽宁",
+        "江苏",
+        "四川"
+      ],
+      "locations": [
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "天津",
+          "province": "天津"
+        },
+        {
+          "city": "厦门",
+          "province": "福建"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "长春",
+          "province": "吉林"
+        },
+        {
+          "city": "沈阳",
+          "province": "辽宁"
+        },
+        {
+          "city": "南京",
+          "province": "江苏"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "苏州",
+          "province": "江苏"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:08:05+08:00",
+      "source": "海康机器人招聘公众号",
+      "sourceUrl": null,
+      "applyUrl": "https://campushr.hikvision.com/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/m4tTD1wfNtOEzNFae3vytQ",
+      "verification": "unverified",
+      "family": "算法、硬件/嵌入式、销售/市场、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTcyOTI=",
+      "company": "百联全渠道电子商务有限公司",
+      "title": "管培生、人工智能、IT技术、人事/行政、运营",
+      "program": "百联全渠道2027届校园招聘",
+      "industry": "IT/互联网/游戏",
+      "cities": [
+        "上海"
+      ],
+      "provinces": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "city": "上海",
+          "province": "上海"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:07:33+08:00",
+      "source": "IN百联全渠道微信公众号",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/guSozNii0Urna63aekugHA",
+      "verification": "unverified",
+      "family": "算法、运营、管培生、职能"
+    },
+    {
+      "id": "offer-ext_OTcyOTM=",
+      "company": "雅诗兰黛（上海）商贸有限公司",
+      "title": "管培生、销售",
+      "program": "雅诗兰黛2027届校园招聘",
+      "industry": "快速消费品",
+      "cities": [
+        "上海"
+      ],
+      "provinces": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "city": "上海",
+          "province": "上海"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:07:01+08:00",
+      "source": "雅诗兰黛集团招聘微信公众号",
+      "sourceUrl": null,
+      "applyUrl": "https://campus.51job.com/elccampus/project.html?tab=1",
+      "announcementUrl": "https://mp.weixin.qq.com/s/EjA5h6az0qDa9KXIQuMFIw",
+      "verification": "unverified",
+      "family": "销售/市场、管培生"
+    },
+    {
+      "id": "offer-ext_OTcyOTQ=",
+      "company": "深圳市大鹏新区区属公办学校",
+      "title": "讲师",
+      "program": "大鹏新区区属公办学校2027届校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "深圳"
+      ],
+      "provinces": [
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "深圳",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:06:31+08:00",
+      "source": "大鹏新区教育和卫生健康局、大鹏新区政府在线",
+      "sourceUrl": null,
+      "applyUrl": "https://dpxq2026.htirc.cn/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/-Mn1K73EGZdJpuWJWvkl2w",
+      "verification": "unverified",
+      "family": "教育"
+    },
+    {
+      "id": "offer-ext_OTcyOTU=",
+      "company": "帆软软件有限公司",
+      "title": "管培生、设计、人事/行政、销售、财务/审计/税务、客服、市场、研发类、项目管理、产品经理、工程师、运营",
+      "program": "帆软2027届校园招聘",
+      "industry": "IT/互联网/游戏",
+      "cities": [
+        "无锡",
+        "南京",
+        "杭州",
+        "上海",
+        "全国"
+      ],
+      "provinces": [
+        "江苏",
+        "浙江",
+        "上海"
+      ],
+      "locations": [
+        {
+          "city": "无锡",
+          "province": "江苏"
+        },
+        {
+          "city": "南京",
+          "province": "江苏"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "全国",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:05:49+08:00",
+      "source": "帆软招聘微信公众号",
+      "sourceUrl": null,
+      "applyUrl": "https://join.fanruan.com/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/3GKDosdvlb5RhPg464z4Zw",
+      "verification": "unverified",
+      "family": "产品、运营、设计、金融/财务、销售/市场、管培生、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTcyOTY=",
+      "company": "ABB（中国）有限公司",
+      "title": "管培生、销售、市场、研发类、产品经理、工程师、硬件",
+      "program": "ABB2026年校园招聘",
+      "industry": "机械/制造业",
+      "cities": [
+        "厦门",
+        "北京",
+        "长沙",
+        "武汉",
+        "大连",
+        "上海",
+        "苏州",
+        "济南",
+        "南京",
+        "西安",
+        "沈阳",
+        "天津",
+        "镇江"
+      ],
+      "provinces": [
+        "福建",
+        "北京",
+        "湖南",
+        "湖北",
+        "辽宁",
+        "上海",
+        "江苏",
+        "山东",
+        "陕西",
+        "天津"
+      ],
+      "locations": [
+        {
+          "city": "厦门",
+          "province": "福建"
+        },
+        {
+          "city": "北京",
+          "province": "北京"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "大连",
+          "province": "辽宁"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "苏州",
+          "province": "江苏"
+        },
+        {
+          "city": "济南",
+          "province": "山东"
+        },
+        {
+          "city": "南京",
+          "province": "江苏"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "沈阳",
+          "province": "辽宁"
+        },
+        {
+          "city": "天津",
+          "province": "天津"
+        },
+        {
+          "city": "镇江",
+          "province": "江苏"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:05:12+08:00",
+      "source": "ABB中国招聘微信公众号",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/kRy8mP7wwg9-nMAAHjrhFw",
+      "verification": "unverified",
+      "family": "硬件/嵌入式、产品、销售/市场、管培生、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTcyOTc=",
+      "company": "瑞聚（广州）信息技术有限公司",
+      "title": "销售、市场",
+      "program": "GEOlyAI2027届校园招聘",
+      "industry": "IT/互联网/游戏",
+      "cities": [
+        "广州",
+        "深圳",
+        "东莞",
+        "佛山"
+      ],
+      "provinces": [
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "深圳",
+          "province": "广东"
+        },
+        {
+          "city": "东莞",
+          "province": "广东"
+        },
+        {
+          "city": "佛山",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:03:50+08:00",
+      "source": "GEOlyAI微信公众号",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://mp.weixin.qq.com/s/UtqUTb8VUmcWXGm1lv40tw",
+      "verification": "unverified",
+      "family": "销售/市场"
+    },
+    {
+      "id": "offer-ext_OTcyOTg=",
+      "company": "皮氏咖啡（上海）有限公司",
+      "title": "管培生、运营",
+      "program": "Peet'sCoffee2027届校园招聘",
+      "industry": "快速消费品",
+      "cities": [
+        "宁波",
+        "无锡",
+        "郑州",
+        "深圳"
+      ],
+      "provinces": [
+        "浙江",
+        "江苏",
+        "河南",
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "宁波",
+          "province": "浙江"
+        },
+        {
+          "city": "无锡",
+          "province": "江苏"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "深圳",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:02:22+08:00",
+      "source": "Peet'sCoffee校园招聘官网（Moka招聘系统）",
+      "sourceUrl": null,
+      "applyUrl": "https://app.mokahr.com/campus-recruitment/coffee/118888?sessionid=#/jobs?commitment%5B0%5D=%E5%85%A8%E8%81%8C&page=1&anchorName=jobsList",
+      "announcementUrl": "https://app.mokahr.com/campus-recruitment/coffee/118888?sessionid=#/jobs?commitment%5B0%5D=%E5%85%A8%E8%81%8C&page=1&anchorName=jobsList",
+      "verification": "unverified",
+      "family": "运营、管培生"
+    },
+    {
+      "id": "offer-ext_OTcyOTk=",
+      "company": "上海大裂谷智能科技有限公司",
+      "title": "人工智能、研发类、工程师、硬件",
+      "program": "SharpaRobotics2027届校园招聘",
+      "industry": "智能硬件",
+      "cities": [
+        "上海"
+      ],
+      "provinces": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "city": "上海",
+          "province": "上海"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:01:43+08:00",
+      "source": "SharpaRobotics校园招聘官网（飞书招聘应用）",
+      "sourceUrl": null,
+      "applyUrl": "https://fcn5hvc5qbfs.feishuapp.com/app/app_17a12zvsb2v#apply",
+      "announcementUrl": "https://fcn5hvc5qbfs.feishuapp.com/app/app_17a12zvsb2v#apply",
+      "verification": "unverified",
+      "family": "算法、硬件/嵌入式、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMDA=",
+      "company": "云南地矿工程勘察集团有限公司",
+      "title": "其他职位",
+      "program": "云南地矿工程勘察集团2027届校园招聘",
+      "industry": "机械/制造业",
+      "cities": [
+        "昆明"
+      ],
+      "provinces": [
+        "云南"
+      ],
+      "locations": [
+        {
+          "city": "昆明",
+          "province": "云南"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T15:01:07+08:00",
+      "source": "云南地矿工程勘察集团有限公司微信公众号",
+      "sourceUrl": null,
+      "applyUrl": "https://mp.weixin.qq.com/s/RgzgZJtqMGC1KebkNzmuFg",
+      "announcementUrl": "https://mp.weixin.qq.com/s/RgzgZJtqMGC1KebkNzmuFg",
+      "verification": "unverified",
+      "family": "其他"
+    },
+    {
+      "id": "offer-ext_OTczMDE=",
+      "company": "博世（中国）投资有限公司",
+      "title": "工程师",
+      "program": "博世2026年校园招聘",
+      "industry": "汽车制造/维修/零配件",
+      "cities": [
+        "苏州",
+        "南京",
+        "上海",
+        "南昌"
+      ],
+      "provinces": [
+        "江苏",
+        "上海",
+        "江西"
+      ],
+      "locations": [
+        {
+          "city": "苏州",
+          "province": "江苏"
+        },
+        {
+          "city": "南京",
+          "province": "江苏"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "南昌",
+          "province": "江西"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:58:47+08:00",
+      "source": "博世招聘官网",
+      "sourceUrl": null,
+      "applyUrl": "https://jobs.bosch.com/zh-cn/?country=cn",
+      "announcementUrl": "https://jobs.bosch.com/zh-cn/?country=cn",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMDI=",
+      "company": "杭州海康威视数字技术股份有限公司",
+      "title": "工程师",
+      "program": "海康威视2027届校园招聘",
+      "industry": "智能硬件",
+      "cities": [
+        "杭州",
+        "台州",
+        "哈尔滨",
+        "石家庄",
+        "郑州",
+        "乌鲁木齐",
+        "深圳",
+        "宁波",
+        "上海",
+        "广州",
+        "南通",
+        "西安",
+        "成都",
+        "盐城",
+        "兰州",
+        "西宁",
+        "无锡",
+        "徐州",
+        "苏州",
+        "嘉兴",
+        "银川",
+        "南宁",
+        "昆明",
+        "海外"
+      ],
+      "provinces": [
+        "浙江",
+        "黑龙江",
+        "河北",
+        "河南",
+        "新疆",
+        "广东",
+        "上海",
+        "江苏",
+        "陕西",
+        "四川",
+        "甘肃",
+        "青海",
+        "宁夏",
+        "广西",
+        "云南"
+      ],
+      "locations": [
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "台州",
+          "province": "浙江"
+        },
+        {
+          "city": "哈尔滨",
+          "province": "黑龙江"
+        },
+        {
+          "city": "石家庄",
+          "province": "河北"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "乌鲁木齐",
+          "province": "新疆"
+        },
+        {
+          "city": "深圳",
+          "province": "广东"
+        },
+        {
+          "city": "宁波",
+          "province": "浙江"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "南通",
+          "province": "江苏"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "盐城",
+          "province": "江苏"
+        },
+        {
+          "city": "兰州",
+          "province": "甘肃"
+        },
+        {
+          "city": "西宁",
+          "province": "青海"
+        },
+        {
+          "city": "无锡",
+          "province": "江苏"
+        },
+        {
+          "city": "徐州",
+          "province": "江苏"
+        },
+        {
+          "city": "苏州",
+          "province": "江苏"
+        },
+        {
+          "city": "嘉兴",
+          "province": "浙江"
+        },
+        {
+          "city": "银川",
+          "province": "宁夏"
+        },
+        {
+          "city": "南宁",
+          "province": "广西"
+        },
+        {
+          "city": "昆明",
+          "province": "云南"
+        },
+        {
+          "city": "海外",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:57:34+08:00",
+      "source": "海康威视校园招聘官网",
+      "sourceUrl": null,
+      "applyUrl": "https://campushr.hikvision.com/school?schoolType=nozxf&activeTab=0",
+      "announcementUrl": "https://campushr.hikvision.com/school?schoolType=nozxf&activeTab=0",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMDM=",
+      "company": "山东省北镇中学、滨州市第一中学、滨州实验学校",
+      "title": "教学研究、讲师",
+      "program": "滨州市直学校2027届校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "滨州"
+      ],
+      "provinces": [
+        "山东"
+      ],
+      "locations": [
+        {
+          "city": "滨州",
+          "province": "山东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:56:53+08:00",
+      "source": "滨州市教育局",
+      "sourceUrl": null,
+      "applyUrl": "https://ybm1.qzpta.cn/cn_qzybm/#/guidePage?vhost=bzjy2027",
+      "announcementUrl": "https://mp.weixin.qq.com/s/jN8vNKNX9xXiY6MSRSgbLg",
+      "verification": "unverified",
+      "family": "教育"
+    },
+    {
+      "id": "offer-ext_OTczMDQ=",
+      "company": "珠海冠宇电池股份有限公司",
+      "title": "研发类",
+      "program": "冠宇集团27届校园招聘",
+      "industry": "新能源",
+      "cities": [
+        "珠海",
+        "重庆",
+        "广州",
+        "海外"
+      ],
+      "provinces": [
+        "广东",
+        "重庆"
+      ],
+      "locations": [
+        {
+          "city": "珠海",
+          "province": "广东"
+        },
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "海外",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:54:55+08:00",
+      "source": "南开大学学生就业指导中心",
+      "sourceUrl": null,
+      "applyUrl": "https://cosmx.zhiye.com/campus",
+      "announcementUrl": "https://cosmx.zhiye.com/campus",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMDU=",
+      "company": "水利部黄河水利委员会",
+      "title": "IT技术、教学研究、人事/行政、财务/审计/税务、法务合规、其他职位、工程管理、传媒类、研发类",
+      "program": "黄河水利委员会2027届校园招聘",
+      "industry": "政府/机构/组织",
+      "cities": [
+        "太原",
+        "济南",
+        "郑州",
+        "成都",
+        "兰州",
+        "西宁",
+        "呼和浩特"
+      ],
+      "provinces": [
+        "山西",
+        "山东",
+        "河南",
+        "四川",
+        "甘肃",
+        "青海",
+        "内蒙古"
+      ],
+      "locations": [
+        {
+          "city": "太原",
+          "province": "山西"
+        },
+        {
+          "city": "济南",
+          "province": "山东"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "兰州",
+          "province": "甘肃"
+        },
+        {
+          "city": "西宁",
+          "province": "青海"
+        },
+        {
+          "city": "呼和浩特",
+          "province": "内蒙古"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:54:15+08:00",
+      "source": "黄河网",
+      "sourceUrl": null,
+      "applyUrl": "http://www.yrcc.gov.cn/rcgkzpzl/index.html",
+      "announcementUrl": "http://www.yrcc.gov.cn/rcgkzpzl/index.html",
+      "verification": "unverified",
+      "family": "软件开发（综合）、运营、金融/财务、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMDY=",
+      "company": "云南锡业集团（控股）有限责任公司",
+      "title": "机械类、IT技术、人事/行政、财务/审计/税务、其他职位、市场、供应链、销售、法务合规、工程管理、研发类、工程师、质检类",
+      "program": "云南锡业集团2027届校园招聘",
+      "industry": "能源/化工/环保",
+      "cities": [
+        "昆明",
+        "郴州",
+        "红河哈尼族彝族自治州",
+        "文山壮族苗族自治州",
+        "东营"
+      ],
+      "provinces": [
+        "云南",
+        "湖南",
+        "山东"
+      ],
+      "locations": [
+        {
+          "city": "昆明",
+          "province": "云南"
+        },
+        {
+          "city": "郴州",
+          "province": "湖南"
+        },
+        {
+          "city": "红河哈尼族彝族自治州",
+          "province": "云南"
+        },
+        {
+          "city": "文山壮族苗族自治州",
+          "province": "云南"
+        },
+        {
+          "city": "东营",
+          "province": "山东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:51:22+08:00",
+      "source": "前程无忧51job",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://xyzp.51job.com/ynxy2027/jobs.html",
+      "verification": "unverified",
+      "family": "软件开发（综合）、金融/财务、销售/市场、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMDc=",
+      "company": "阿里巴巴（中国）有限公司",
+      "title": "人工智能、IT技术、人事/行政、财务/审计/税务、客服、其他职位、市场、运营、产品经理、策划、供应链、物流管理、设计、销售、法务合规、传媒类、研发类、项目管理、工程师",
+      "program": "阿里巴巴27届校园招聘",
+      "industry": "IT/互联网/游戏",
+      "cities": [
+        "北京",
+        "广州",
+        "杭州",
+        "上海",
+        "深圳",
+        "厦门",
+        "成都"
+      ],
+      "provinces": [
+        "北京",
+        "广东",
+        "浙江",
+        "上海",
+        "福建",
+        "四川"
+      ],
+      "locations": [
+        {
+          "city": "北京",
+          "province": "北京"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "深圳",
+          "province": "广东"
+        },
+        {
+          "city": "厦门",
+          "province": "福建"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:49:17+08:00",
+      "source": "阿里巴巴校园招聘官网",
+      "sourceUrl": null,
+      "applyUrl": "https://campus-talent.alibaba.com/campus/position?batchId=100000760001&filterParams=customDeptVKQ50FFJNV9M",
+      "announcementUrl": "https://campus-talent.alibaba.com/campus/position?batchId=100000760001&filterParams=customDeptVKQ50FFJNV9M",
+      "verification": "unverified",
+      "family": "算法、产品、运营、设计、金融/财务、销售/市场、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMDg=",
+      "company": "中建八局华中建设有限公司",
+      "title": "机械类、人工智能、IT技术、人事/行政、财务/审计/税务、法务合规、其他职位、工程管理、市场、工程师",
+      "program": "中建八局华中公司2027届校园招聘",
+      "industry": "房地产业/建筑业",
+      "cities": [
+        "武汉",
+        "长沙",
+        "郑州",
+        "南昌",
+        "合肥"
+      ],
+      "provinces": [
+        "湖北",
+        "湖南",
+        "河南",
+        "江西",
+        "安徽"
+      ],
+      "locations": [
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "南昌",
+          "province": "江西"
+        },
+        {
+          "city": "合肥",
+          "province": "安徽"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:48:37+08:00",
+      "source": "中建八局华中建设有限公司招聘官网",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://job.cscec8b.com.cn/8bhz",
+      "verification": "unverified",
+      "family": "算法、金融/财务、销售/市场、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMDk=",
+      "company": "广东广播电视台",
+      "title": "传媒类、人事/行政、财务/审计/税务、运营、IT技术",
+      "program": "广东广播电视台2027届校园招聘",
+      "industry": "文化/传媒/广告/体育",
+      "cities": [
+        "广州"
+      ],
+      "provinces": [
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "广州",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:47:26+08:00",
+      "source": "前程无忧校园招聘页面",
+      "sourceUrl": null,
+      "applyUrl": "http://campus.51job.com/grt/",
+      "announcementUrl": "http://campus.51job.com/grt/",
+      "verification": "unverified",
+      "family": "软件开发（综合）、运营、金融/财务、职能"
+    },
+    {
+      "id": "offer-ext_OTczMTA=",
+      "company": "中国矿产资源集团有限公司",
+      "title": "战略类、IT技术、人事/行政、财务/审计/税务、咨询、其他职位、市场、项目管理",
+      "program": "中国矿产资源集团2026年校园招聘",
+      "industry": "能源/化工/环保",
+      "cities": [
+        "保定"
+      ],
+      "provinces": [
+        "河北"
+      ],
+      "locations": [
+        {
+          "city": "保定",
+          "province": "河北"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:46:30+08:00",
+      "source": "国聘网",
+      "sourceUrl": null,
+      "applyUrl": "https://www.iguopin.com/company/jobs?id=10685402531252365",
+      "announcementUrl": "https://www.iguopin.com/company/jobs?id=10685402531252365",
+      "verification": "unverified",
+      "family": "软件开发（综合）、金融/财务、销售/市场、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMTE=",
+      "company": "中国民用航空新疆空中交通管理局",
+      "title": "其他职位、工程师",
+      "program": "民航新疆空管局2027届校园招聘",
+      "industry": "交通/物流/仓储",
+      "cities": [
+        "乌鲁木齐"
+      ],
+      "provinces": [
+        "新疆"
+      ],
+      "locations": [
+        {
+          "city": "乌鲁木齐",
+          "province": "新疆"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:44:08+08:00",
+      "source": "易考报名平台",
+      "sourceUrl": null,
+      "applyUrl": "https://eztest.org/manager/student/enroll/6467/",
+      "announcementUrl": "https://eztest.org/manager/student/enroll/6467/",
+      "verification": "unverified",
+      "family": "研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMTI=",
+      "company": "深圳市龙岗区教育局",
+      "title": "讲师、教学研究",
+      "program": "深圳市龙岗区教育局2027届校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "深圳"
+      ],
+      "provinces": [
+        "广东"
+      ],
+      "locations": [
+        {
+          "city": "深圳",
+          "province": "广东"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": "2027-01-06",
+      "updatedAt": "2026-12-28T14:42:32+08:00",
+      "source": "深圳市龙岗区教育局报名系统",
+      "sourceUrl": null,
+      "applyUrl": "https://bm.gd-pa.cn/wsbm/index/notice/sysList?fcode=lgjy",
+      "announcementUrl": "https://www.lg.gov.cn/bmzz/jyj/xxgk/rsxx/content/post_13126771.html",
+      "verification": "unverified",
+      "family": "教育"
+    },
+    {
+      "id": "offer-ext_OTczMTQ=",
+      "company": "南京金斯瑞生物科技有限公司",
+      "title": "销售、财务/审计/税务、人工智能、研发类、项目管理、工程师",
+      "program": "金斯瑞2026年校园招聘",
+      "industry": "医疗/医药/生物",
+      "cities": [
+        "南京",
+        "海外"
+      ],
+      "provinces": [
+        "江苏"
+      ],
+      "locations": [
+        {
+          "city": "南京",
+          "province": "江苏"
+        },
+        {
+          "city": "海外",
+          "province": null
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:41:04+08:00",
+      "source": "微信公众号“金斯瑞招聘”",
+      "sourceUrl": null,
+      "applyUrl": "https://mp.weixin.qq.com/s/AMm1eekjXYbtPMSLwEPf-A",
+      "announcementUrl": "https://mp.weixin.qq.com/s/AMm1eekjXYbtPMSLwEPf-A",
+      "verification": "unverified",
+      "family": "算法、金融/财务、销售/市场、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMTU=",
+      "company": "长鑫存储技术有限公司",
+      "title": "研发类、其他职位、IT技术",
+      "program": "长鑫2026年校园招聘",
+      "industry": "通信/电子/半导体",
+      "cities": [
+        "合肥",
+        "北京",
+        "上海",
+        "西安",
+        "海外"
+      ],
+      "provinces": [
+        "安徽",
+        "北京",
+        "上海",
+        "陕西"
+      ],
+      "locations": [
+        {
+          "city": "合肥",
+          "province": "安徽"
+        },
+        {
+          "city": "北京",
+          "province": "北京"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "海外",
+          "province": null
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:40:34+08:00",
+      "source": "微信公众号",
+      "sourceUrl": null,
+      "applyUrl": "https://mp.weixin.qq.com/s/ROdoQYbFsNwgmVtcW_OGJw",
+      "announcementUrl": "https://mp.weixin.qq.com/s/ROdoQYbFsNwgmVtcW_OGJw",
+      "verification": "unverified",
+      "family": "软件开发（综合）、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMTY=",
+      "company": "西安西电电工材料有限责任公司",
+      "title": "机械类、人工智能、研发类、工程师",
+      "program": "西电电工材料2027届校园招聘",
+      "industry": "通信/电子/半导体",
+      "cities": [
+        "咸阳"
+      ],
+      "provinces": [
+        "陕西"
+      ],
+      "locations": [
+        {
+          "city": "咸阳",
+          "province": "陕西"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:39:53+08:00",
+      "source": "陕西省中小企业人才市场（来源：长安大学）",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "http://www.sxszxqyrcsc.cn/guoyangqi/526.html",
+      "verification": "unverified",
+      "family": "算法、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMTc=",
+      "company": "成都兴城投资集团有限公司,成都建工集团有限公司",
+      "title": "财务/审计/税务、其他职位、工程管理",
+      "program": "成都兴城投资集团、成都建工集团2026年校园招聘",
+      "industry": "房地产业/建筑业",
+      "cities": [
+        "成都"
+      ],
+      "provinces": [
+        "四川"
+      ],
+      "locations": [
+        {
+          "city": "成都",
+          "province": "四川"
+        }
+      ],
+      "cohort": "2026届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:37:44+08:00",
+      "source": "成都兴城投资集团有限公司官网",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://www.cdxctz.com/giftedinfo.aspx?t=52&contentid=562",
+      "verification": "unverified",
+      "family": "金融/财务、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTczMTg=",
+      "company": "淮安旭创科技有限公司",
+      "title": "管培生",
+      "program": "淮安旭创2027届校园招聘",
+      "industry": "通信/电子/半导体",
+      "cities": [
+        "淮安",
+        "苏州",
+        "铜陵"
+      ],
+      "provinces": [
+        "江苏",
+        "安徽"
+      ],
+      "locations": [
+        {
+          "city": "淮安",
+          "province": "江苏"
+        },
+        {
+          "city": "苏州",
+          "province": "江苏"
+        },
+        {
+          "city": "铜陵",
+          "province": "安徽"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:36:37+08:00",
+      "source": "微信公众号“淮安经开区招聘”",
+      "sourceUrl": null,
+      "applyUrl": "https://mp.weixin.qq.com/s/eB9XvswjH6SoJo_cG3F87Q",
+      "announcementUrl": "https://mp.weixin.qq.com/s/eB9XvswjH6SoJo_cG3F87Q",
+      "verification": "unverified",
+      "family": "管培生"
+    },
+    {
+      "id": "offer-ext_OTczMjI=",
+      "company": "武汉市少年志教育咨询发展有限责任公司",
+      "title": "教学研究、辅导老师",
+      "program": "少年志教育2027届校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "武汉",
+        "长沙",
+        "南昌"
+      ],
+      "provinces": [
+        "湖北",
+        "湖南",
+        "江西"
+      ],
+      "locations": [
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        },
+        {
+          "city": "南昌",
+          "province": "江西"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:32:00+08:00",
+      "source": "华中科技大学就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://jsj.top/f/BFaSYY",
+      "announcementUrl": "https://job.hust.edu.cn/zpinfo1/2476545.htm",
+      "verification": "unverified",
+      "family": "教育"
+    },
+    {
+      "id": "offer-ext_OTczMjM=",
+      "company": "北京越知远见科技咨询有限公司",
+      "title": "教学研究",
+      "program": "乌兹别克斯坦学前与学校教育部2027届校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "海外"
+      ],
+      "provinces": [],
+      "locations": [
+        {
+          "city": "海外",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:31:20+08:00",
+      "source": "安徽师范大学就业服务网",
+      "sourceUrl": null,
+      "applyUrl": "https://ccnvtxzpbvfa.feishu.cn/share/base/form/shrcnC2RwEMG83byFzYmt7pItjd",
+      "announcementUrl": "https://career.ahnu.edu.cn/info/1008/39892.htm",
+      "verification": "unverified",
+      "family": "其他"
+    },
+    {
+      "id": "offer-ext_OTczMjQ=",
+      "company": "北京大生在线科技有限公司",
+      "title": "讲师",
+      "program": "51Talk2027届校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "全国"
+      ],
+      "provinces": [],
+      "locations": [
+        {
+          "city": "全国",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:29:24+08:00",
+      "source": "安徽师范大学就业服务网",
+      "sourceUrl": null,
+      "applyUrl": "https://enrecruit.51suyang.cn/#/?channel=923",
+      "announcementUrl": "https://career.ahnu.edu.cn/info/1008/39872.htm",
+      "verification": "unverified",
+      "family": "教育"
+    },
+    {
+      "id": "offer-ext_OTczMjU=",
+      "company": "江苏南京旅游集散中心旅行社有限公司",
+      "title": "销售、客服",
+      "program": "南京旅游集散中心旅行社2027届校园招聘",
+      "industry": "生活服务业",
+      "cities": [
+        "南京"
+      ],
+      "provinces": [
+        "江苏"
+      ],
+      "locations": [
+        {
+          "city": "南京",
+          "province": "江苏"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:27:17+08:00",
+      "source": "安徽师范大学就业服务网",
+      "sourceUrl": null,
+      "applyUrl": null,
+      "announcementUrl": "https://career.ahnu.edu.cn/info/1008/39852.htm",
+      "verification": "unverified",
+      "family": "销售/市场、职能"
+    },
+    {
+      "id": "offer-ext_OTczMjY=",
+      "company": "广东世纪晓教育科技有限公司",
+      "title": "教学研究、人事/行政、运营",
+      "program": "星火教育26年校园招聘",
+      "industry": "教育/培训/科研",
+      "cities": [
+        "杭州",
+        "绍兴",
+        "温州",
+        "嘉兴",
+        "台州",
+        "金华",
+        "湖州"
+      ],
+      "provinces": [
+        "浙江"
+      ],
+      "locations": [
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "绍兴",
+          "province": "浙江"
+        },
+        {
+          "city": "温州",
+          "province": "浙江"
+        },
+        {
+          "city": "嘉兴",
+          "province": "浙江"
+        },
+        {
+          "city": "台州",
+          "province": "浙江"
+        },
+        {
+          "city": "金华",
+          "province": "浙江"
+        },
+        {
+          "city": "湖州",
+          "province": "浙江"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-28T14:25:25+08:00",
+      "source": "淮北师范大学就业信息网",
+      "sourceUrl": null,
+      "applyUrl": "https://jyzd.chnu.edu.cn/xsfw/gwxx/content_157841",
+      "announcementUrl": "https://jyzd.chnu.edu.cn/xsfw/gwxx/content_157841",
+      "verification": "unverified",
+      "family": "运营、职能"
+    },
     {
       "id": "offer-ext_OTcxMjk=",
       "company": "科华数据股份有限公司",
@@ -2311,6 +3981,22 @@
         {
           "city": "海外",
           "province": null
+        },
+        {
+          "city": "泰国",
+          "province": null
+        },
+        {
+          "city": "美国",
+          "province": null
+        },
+        {
+          "city": "摩洛哥",
+          "province": null
+        },
+        {
+          "city": "安徽",
+          "province": "安徽"
         }
       ],
       "cohort": "2027届",
@@ -2378,6 +4064,82 @@
         {
           "city": "南京",
           "province": "江苏"
+        },
+        {
+          "city": "石家庄",
+          "province": "河北"
+        },
+        {
+          "city": "太原",
+          "province": "山西"
+        },
+        {
+          "city": "呼和浩特",
+          "province": "内蒙古"
+        },
+        {
+          "city": "沈阳",
+          "province": "辽宁"
+        },
+        {
+          "city": "长春",
+          "province": "吉林"
+        },
+        {
+          "city": "哈尔滨",
+          "province": "黑龙江"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "合肥",
+          "province": "安徽"
+        },
+        {
+          "city": "济南",
+          "province": "山东"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "广西",
+          "province": "广西"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "贵阳",
+          "province": "贵州"
+        },
+        {
+          "city": "昆明",
+          "province": "云南"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "兰州",
+          "province": "甘肃"
+        },
+        {
+          "city": "乌鲁木齐",
+          "province": "新疆"
         }
       ],
       "cohort": "2026届、2027届",
@@ -8925,6 +10687,603 @@
       "family": "后端开发、算法、数据分析、测试、硬件/嵌入式、产品、销售/市场、管培生、职能、研发/工程"
     },
     {
+      "id": "offer-ext_OTQ0NDE=",
+      "company": "南京科远智慧科技集团股份有限公司",
+      "title": "IT技术、研发类、工程师、硬件",
+      "program": "科远智慧2027校园招聘",
+      "industry": "机械/制造业",
+      "cities": [
+        "南京",
+        "西安",
+        "太原",
+        "全国",
+        "石家庄",
+        "呼和浩特",
+        "沈阳",
+        "长春",
+        "哈尔滨",
+        "杭州",
+        "合肥",
+        "济南",
+        "郑州",
+        "武汉",
+        "广州",
+        "广西",
+        "成都",
+        "贵阳",
+        "昆明",
+        "兰州",
+        "乌鲁木齐"
+      ],
+      "provinces": [
+        "江苏",
+        "陕西",
+        "山西",
+        "河北",
+        "内蒙古",
+        "辽宁",
+        "吉林",
+        "黑龙江",
+        "浙江",
+        "安徽",
+        "山东",
+        "河南",
+        "湖北",
+        "广东",
+        "广西",
+        "四川",
+        "贵州",
+        "云南",
+        "甘肃",
+        "新疆"
+      ],
+      "locations": [
+        {
+          "city": "南京",
+          "province": "江苏"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "太原",
+          "province": "山西"
+        },
+        {
+          "city": "全国",
+          "province": null
+        },
+        {
+          "city": "石家庄",
+          "province": "河北"
+        },
+        {
+          "city": "呼和浩特",
+          "province": "内蒙古"
+        },
+        {
+          "city": "沈阳",
+          "province": "辽宁"
+        },
+        {
+          "city": "长春",
+          "province": "吉林"
+        },
+        {
+          "city": "哈尔滨",
+          "province": "黑龙江"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "合肥",
+          "province": "安徽"
+        },
+        {
+          "city": "济南",
+          "province": "山东"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "广西",
+          "province": "广西"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "贵阳",
+          "province": "贵州"
+        },
+        {
+          "city": "昆明",
+          "province": "云南"
+        },
+        {
+          "city": "兰州",
+          "province": "甘肃"
+        },
+        {
+          "city": "乌鲁木齐",
+          "province": "新疆"
+        }
+      ],
+      "cohort": "2026届、2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-24T17:03:15+08:00",
+      "source": "微信公众号",
+      "sourceUrl": null,
+      "applyUrl": "https://sciyon.zhiye.com/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/GMmxbIMB0TxqAdM3OCh6rg",
+      "verification": "unverified",
+      "family": "软件开发（综合）、硬件/嵌入式、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTAxMDk=",
+      "company": "南京科远智慧科技集团股份有限公司",
+      "title": "设计、工程师、硬件",
+      "program": "科远智慧2027届校园招聘",
+      "industry": "机械/制造业",
+      "cities": [
+        "南京",
+        "贵阳",
+        "重庆",
+        "郑州",
+        "昆明",
+        "长春",
+        "哈尔滨",
+        "成都",
+        "济南",
+        "呼和浩特",
+        "沈阳",
+        "西安",
+        "石家庄",
+        "兰州",
+        "乌鲁木齐",
+        "杭州",
+        "武汉",
+        "合肥",
+        "太原",
+        "广州",
+        "广西"
+      ],
+      "provinces": [
+        "江苏",
+        "贵州",
+        "重庆",
+        "河南",
+        "云南",
+        "吉林",
+        "黑龙江",
+        "四川",
+        "山东",
+        "内蒙古",
+        "辽宁",
+        "陕西",
+        "河北",
+        "甘肃",
+        "新疆",
+        "浙江",
+        "湖北",
+        "安徽",
+        "山西",
+        "广东",
+        "广西"
+      ],
+      "locations": [
+        {
+          "city": "南京",
+          "province": "江苏"
+        },
+        {
+          "city": "贵阳",
+          "province": "贵州"
+        },
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "昆明",
+          "province": "云南"
+        },
+        {
+          "city": "长春",
+          "province": "吉林"
+        },
+        {
+          "city": "哈尔滨",
+          "province": "黑龙江"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "济南",
+          "province": "山东"
+        },
+        {
+          "city": "呼和浩特",
+          "province": "内蒙古"
+        },
+        {
+          "city": "沈阳",
+          "province": "辽宁"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "石家庄",
+          "province": "河北"
+        },
+        {
+          "city": "兰州",
+          "province": "甘肃"
+        },
+        {
+          "city": "乌鲁木齐",
+          "province": "新疆"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "合肥",
+          "province": "安徽"
+        },
+        {
+          "city": "太原",
+          "province": "山西"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "广西",
+          "province": "广西"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-24T17:03:15+08:00",
+      "source": "科远智慧招聘",
+      "sourceUrl": null,
+      "applyUrl": "https://sciyon.zhiye.com/",
+      "announcementUrl": "https://mp.weixin.qq.com/s/0IbSvOckkOHA33IvqfMxPA",
+      "verification": "unverified",
+      "family": "硬件/嵌入式、设计、研发/工程"
+    },
+    {
+      "company": "科远智慧",
+      "title": "智能控制算法工程师,智能发电技术工程师,燃机控制算法工程师,C++开发工程师,嵌入式软件开发工程师,嵌入式硬件开发工程师,Java开发工程师,电力现货交易算法工程师,调度排程开发工程师,控制技术工程师,运动控制算法工程师,装备智能化开发工程师,电力开发工程师,液压设计工程师,自控技术工程师,电气技术工程师,行业应用工程师",
+      "program": null,
+      "industry": "IT/互联网/游戏",
+      "cities": [
+        "成都",
+        "重庆",
+        "贵阳",
+        "哈尔滨",
+        "杭州",
+        "合肥",
+        "呼和浩特",
+        "济南",
+        "昆明",
+        "兰州",
+        "南京",
+        "沈阳",
+        "石家庄",
+        "太原",
+        "乌鲁木齐",
+        "武汉",
+        "西安",
+        "长春",
+        "郑州",
+        "广州",
+        "广西"
+      ],
+      "provinces": [
+        "四川",
+        "重庆",
+        "贵州",
+        "黑龙江",
+        "浙江",
+        "安徽",
+        "内蒙古",
+        "山东",
+        "云南",
+        "甘肃",
+        "江苏",
+        "辽宁",
+        "河北",
+        "山西",
+        "新疆",
+        "湖北",
+        "陕西",
+        "吉林",
+        "河南",
+        "广东",
+        "广西"
+      ],
+      "locations": [
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "贵阳",
+          "province": "贵州"
+        },
+        {
+          "city": "哈尔滨",
+          "province": "黑龙江"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "合肥",
+          "province": "安徽"
+        },
+        {
+          "city": "呼和浩特",
+          "province": "内蒙古"
+        },
+        {
+          "city": "济南",
+          "province": "山东"
+        },
+        {
+          "city": "昆明",
+          "province": "云南"
+        },
+        {
+          "city": "兰州",
+          "province": "甘肃"
+        },
+        {
+          "city": "南京",
+          "province": "江苏"
+        },
+        {
+          "city": "沈阳",
+          "province": "辽宁"
+        },
+        {
+          "city": "石家庄",
+          "province": "河北"
+        },
+        {
+          "city": "太原",
+          "province": "山西"
+        },
+        {
+          "city": "乌鲁木齐",
+          "province": "新疆"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "长春",
+          "province": "吉林"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "广西",
+          "province": "广西"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-24T17:03:15+08:00",
+      "source": "手动导入",
+      "sourceUrl": null,
+      "applyUrl": "https://sciyon.zhiye.com/campus/jobs",
+      "announcementUrl": "https://mp.weixin.qq.com/s/0IbSvOckkOHA33IvqfMxPA",
+      "verification": "unverified",
+      "id": "manual-f77dd558243bf586f444",
+      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
+      "family": "后端开发、算法、硬件/嵌入式、研发/工程"
+    },
+    {
+      "company": "科远智慧",
+      "title": "智能控制系统开发工程师,智能发电技术工程师,燃机控制算法工程师,C++开发工程师,嵌入式硬件开发工程师,嵌入式软件开发工程师,JAVA开发工程师,电力开发工程师,智能控制工程师,控制优化工程师,透平控制技术工程师,化工控制技术工程师,冶金控制技术工程师,调度排程开发工程师,运动控制算法工程师,自控技术工程师,电气项目工程师,行业应用工程师",
+      "program": null,
+      "industry": "制造业",
+      "cities": [
+        "南京",
+        "全国",
+        "石家庄",
+        "太原",
+        "西安",
+        "呼和浩特",
+        "沈阳",
+        "长春",
+        "哈尔滨",
+        "杭州",
+        "合肥",
+        "济南",
+        "郑州",
+        "武汉",
+        "广州",
+        "广西",
+        "成都",
+        "贵阳",
+        "昆明",
+        "兰州",
+        "乌鲁木齐"
+      ],
+      "provinces": [
+        "江苏",
+        "河北",
+        "山西",
+        "陕西",
+        "内蒙古",
+        "辽宁",
+        "吉林",
+        "黑龙江",
+        "浙江",
+        "安徽",
+        "山东",
+        "河南",
+        "湖北",
+        "广东",
+        "广西",
+        "四川",
+        "贵州",
+        "云南",
+        "甘肃",
+        "新疆"
+      ],
+      "locations": [
+        {
+          "city": "南京",
+          "province": "江苏"
+        },
+        {
+          "city": "全国",
+          "province": null
+        },
+        {
+          "city": "石家庄",
+          "province": "河北"
+        },
+        {
+          "city": "太原",
+          "province": "山西"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "呼和浩特",
+          "province": "内蒙古"
+        },
+        {
+          "city": "沈阳",
+          "province": "辽宁"
+        },
+        {
+          "city": "长春",
+          "province": "吉林"
+        },
+        {
+          "city": "哈尔滨",
+          "province": "黑龙江"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "合肥",
+          "province": "安徽"
+        },
+        {
+          "city": "济南",
+          "province": "山东"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "广西",
+          "province": "广西"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "贵阳",
+          "province": "贵州"
+        },
+        {
+          "city": "昆明",
+          "province": "云南"
+        },
+        {
+          "city": "兰州",
+          "province": "甘肃"
+        },
+        {
+          "city": "乌鲁木齐",
+          "province": "新疆"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-24T17:03:15+08:00",
+      "source": "手动导入",
+      "sourceUrl": null,
+      "applyUrl": "https://sciyon.zhiye.com/campus/jobs",
+      "announcementUrl": "https://mp.weixin.qq.com/s/GMmxbIMB0TxqAdM3OCh6rg",
+      "verification": "unverified",
+      "id": "manual-833f92889eae8be5527a",
+      "__carryFrom": "",
+      "manualUpdatedAt": "2026-11-21T08:50:23.245Z",
+      "family": "后端开发、算法、硬件/嵌入式、研发/工程"
+    },
+    {
       "company": "浩鲸科技",
       "title": "培训讲师（俄语/法语方向）、嵌入式软件工程师、推理加速工程师、VLA算法工程师、导航与控制算法工程师、强化学习运控算法工程师、语音算法工程师、交付运维工程师（俄语方向）、海外销售管培生（葡语）、海外销售管培生（英语）、海外销售管培生（法语）、项目经理管培生（西语/法语方向）、国际交付运维工程师、产品经理管培生、交付工程师、开发工程师、人力资源管培生、海外财务专员、国际交付工程师（俄语）、后端开发工程师、全栈开发工程师、数据库开发工程师、算法工程师（推理加速）、算法工程师（图像算法）、算法工程师（自然语言）、算法工程师（数据挖掘）、JAVA开发工程师、C++（嵌入式开发）、java开发工程师（国际）、国际交付工程师、java开发工程师（国内）、产品经理（国内）、开发工程师（国内）、开发工程师（国际）、交付运维工程师、云交付工程师（云智能）、交付运维工程师（西语方向）、大模型开发工程师、云网交付工程师、需求方案管培生、测试工程师",
       "program": null,
@@ -10910,6 +13269,697 @@
       "family": "后端开发、算法、硬件/嵌入式、研发/工程"
     },
     {
+      "id": "offer-ext_OTYzMTU=",
+      "company": "浙江零跑科技股份有限公司",
+      "title": "管培生、法务合规、运营、工程师、硬件",
+      "program": "零跑汽车27届秋招补录",
+      "industry": "汽车制造/维修/零配件",
+      "cities": [
+        "杭州",
+        "上海",
+        "金华",
+        "广州",
+        "长沙",
+        "郑州",
+        "成都",
+        "武汉",
+        "天津",
+        "西安",
+        "重庆",
+        "湖州",
+        "义乌"
+      ],
+      "provinces": [
+        "浙江",
+        "上海",
+        "广东",
+        "湖南",
+        "河南",
+        "四川",
+        "湖北",
+        "天津",
+        "陕西",
+        "重庆"
+      ],
+      "locations": [
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "金华",
+          "province": "浙江"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "天津",
+          "province": "天津"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "湖州",
+          "province": "浙江"
+        },
+        {
+          "city": "义乌",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招补招",
+      "deadline": null,
+      "updatedAt": "2026-12-24T10:37:15+08:00",
+      "source": "零跑招聘",
+      "sourceUrl": null,
+      "applyUrl": "https://leapmotor1.zhiye.com/campus",
+      "announcementUrl": "https://mp.weixin.qq.com/s/d6R6-tKlG6eMhdqaV0VSxw",
+      "verification": "unverified",
+      "family": "硬件/嵌入式、运营、管培生、职能、研发/工程"
+    },
+    {
+      "id": "offer-ext_OTI0NTk=",
+      "company": "浙江零跑科技股份有限公司",
+      "title": "校招-电驱NVH性能工程师、校招-电机设计工程师、校招-应用软件工程师（车载电源）、校招-AI客服系统运营专员、校招-电源控制算法工程师、校招-电控算法工程师（主驱/压缩机）、校招-SLAM算法工程师-机器学习方向、校招-电池算法工程师、校招-世界模型算法工程师、校招-端到端算法工程师、校招-质量工程师、校招-焊装工艺工程师 等100个校招岗位",
+      "program": "零跑汽车2026届校园招聘",
+      "industry": "汽车制造/维修/零配件",
+      "cities": [
+        "金华",
+        "天津",
+        "上海",
+        "杭州",
+        "湖州",
+        "郑州",
+        "武汉",
+        "长沙",
+        "广州",
+        "重庆",
+        "成都",
+        "西安",
+        "义乌"
+      ],
+      "provinces": [
+        "浙江",
+        "天津",
+        "上海",
+        "河南",
+        "湖北",
+        "湖南",
+        "广东",
+        "重庆",
+        "四川",
+        "陕西"
+      ],
+      "locations": [
+        {
+          "city": "金华",
+          "province": "浙江"
+        },
+        {
+          "city": "天津",
+          "province": "天津"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "湖州",
+          "province": "浙江"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "义乌",
+          "province": null
+        }
+      ],
+      "cohort": "2026届、2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-24T10:37:15+08:00",
+      "source": "零跑汽车招聘官网",
+      "sourceUrl": null,
+      "applyUrl": "https://leapmotor1.zhiye.com/campus",
+      "announcementUrl": "https://leapmotor1.zhiye.com/campus",
+      "verification": "unverified",
+      "family": "算法、运营、职能、研发/工程"
+    },
+    {
+      "id": "xixicc-d7fc731880658658568b",
+      "company": "零跑汽车",
+      "title": "校招-电驱NVH性能工程师、校招-电机设计工程师、校招-应用软件工程师（车载电源）、校招-AI客服系统运营专员、校招-电源控制算法工程师、校招-电控算法工程师（主驱/压缩机）、校招-SLAM算法工程师-机器学习方向、校招-电池算法工程师、校招-世界模型算法工程师、校招-端到端算法工程师、校招-质量工程师、校招-焊装工艺工程师 等100个校招岗位",
+      "program": "零售管培生",
+      "industry": "新能源车企",
+      "cities": [
+        "天津",
+        "上海",
+        "杭州",
+        "湖州",
+        "金华",
+        "郑州",
+        "武汉",
+        "长沙",
+        "广州",
+        "重庆",
+        "成都",
+        "西安",
+        "义乌"
+      ],
+      "provinces": [
+        "天津",
+        "上海",
+        "浙江",
+        "河南",
+        "湖北",
+        "湖南",
+        "广东",
+        "重庆",
+        "四川",
+        "陕西"
+      ],
+      "locations": [
+        {
+          "city": "天津",
+          "province": "天津"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "湖州",
+          "province": "浙江"
+        },
+        {
+          "city": "金华",
+          "province": "浙江"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "义乌",
+          "province": null
+        }
+      ],
+      "cohort": "2026届、2027届",
+      "batch": "正式批",
+      "deadline": null,
+      "updatedAt": "2026-12-24T10:37:15+08:00",
+      "source": "xixicc2027",
+      "sourceUrl": "https://github.com/xixicc186/xixicc2027/blob/main/jobs.json",
+      "applyUrl": "https://leapmotor1.zhiye.com/campus/jobs?memory=%7B%7D&silence=1",
+      "announcementUrl": null,
+      "verification": "unverified",
+      "family": "算法、运营、职能、研发/工程"
+    },
+    {
+      "company": "零跑汽车",
+      "title": "校招-电驱NVH性能工程师、校招-电机设计工程师、校招-应用软件工程师（车载电源）、校招-AI客服系统运营专员、校招-电源控制算法工程师、校招-电控算法工程师（主驱/压缩机）、校招-SLAM算法工程师-机器学习方向、校招-电池算法工程师、校招-世界模型算法工程师、校招-端到端算法工程师、校招-质量工程师、校招-焊装工艺工程师 等100个校招岗位",
+      "program": null,
+      "industry": "制造业",
+      "cities": [
+        "成都",
+        "重庆",
+        "广州",
+        "杭州",
+        "金华",
+        "上海",
+        "天津",
+        "武汉",
+        "西安",
+        "长沙",
+        "郑州",
+        "湖州",
+        "义乌"
+      ],
+      "provinces": [
+        "四川",
+        "重庆",
+        "广东",
+        "浙江",
+        "上海",
+        "天津",
+        "湖北",
+        "陕西",
+        "湖南",
+        "河南"
+      ],
+      "locations": [
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "金华",
+          "province": "浙江"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "天津",
+          "province": "天津"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "湖州",
+          "province": "浙江"
+        },
+        {
+          "city": "义乌",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-24T10:37:15+08:00",
+      "source": "手动导入",
+      "sourceUrl": null,
+      "applyUrl": "https://leapmotor1.zhiye.com/campus",
+      "announcementUrl": "https://mp.weixin.qq.com/s/uXA94p5o04U9BLyP-5XKOg",
+      "verification": "unverified",
+      "id": "manual-31baca849a27b9fda8d1",
+      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
+      "family": "算法、运营、职能、研发/工程"
+    },
+    {
+      "company": "零跑汽车",
+      "title": "智驾算法类、三电算法类、软件开发类、硬件开发类、电池研发类、电驱研发类、汽车电子研发类、整车研发类、大数据类、质量类、技术类、制造类、供应链类、采购类、IT类、职能类、工艺类、物流类",
+      "program": null,
+      "industry": "制造业",
+      "cities": [
+        "杭州",
+        "湖州",
+        "金华",
+        "天津",
+        "上海",
+        "郑州",
+        "武汉",
+        "长沙",
+        "广州",
+        "重庆",
+        "成都",
+        "西安",
+        "义乌"
+      ],
+      "provinces": [
+        "浙江",
+        "天津",
+        "上海",
+        "河南",
+        "湖北",
+        "湖南",
+        "广东",
+        "重庆",
+        "四川",
+        "陕西"
+      ],
+      "locations": [
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "湖州",
+          "province": "浙江"
+        },
+        {
+          "city": "金华",
+          "province": "浙江"
+        },
+        {
+          "city": "天津",
+          "province": "天津"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "义乌",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-24T10:37:15+08:00",
+      "source": "手动导入",
+      "sourceUrl": null,
+      "applyUrl": "https://leapmotor1.zhiye.com/campus/jobs",
+      "announcementUrl": "https://mp.weixin.qq.com/s/uHIkXxj_4vq6qWre8JbOgg",
+      "verification": "unverified",
+      "id": "manual-0c984f610f1d1212297c",
+      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
+      "family": "算法、数据分析、硬件/嵌入式、职能、研发/工程"
+    },
+    {
+      "company": "零跑汽车",
+      "title": "智驾算法类（含AI方向）,三电算法类,嵌软类,硬件类,大数据类,整车研发类,电池研发类,电驱研发类",
+      "program": null,
+      "industry": "能源/化工/环保",
+      "cities": [
+        "杭州",
+        "天津",
+        "上海",
+        "湖州",
+        "金华",
+        "郑州",
+        "武汉",
+        "长沙",
+        "广州",
+        "重庆",
+        "成都",
+        "西安",
+        "义乌"
+      ],
+      "provinces": [
+        "浙江",
+        "天津",
+        "上海",
+        "河南",
+        "湖北",
+        "湖南",
+        "广东",
+        "重庆",
+        "四川",
+        "陕西"
+      ],
+      "locations": [
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "天津",
+          "province": "天津"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "湖州",
+          "province": "浙江"
+        },
+        {
+          "city": "金华",
+          "province": "浙江"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "义乌",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-24T10:37:15+08:00",
+      "source": "手动导入",
+      "sourceUrl": null,
+      "applyUrl": "https://leapmotor1.zhiye.com/campus",
+      "announcementUrl": "https://mp.weixin.qq.com/s/yk8Cy9PPKuMJj-COKpcCow",
+      "verification": "unverified",
+      "id": "manual-3b142e40615b7594ede9",
+      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
+      "family": "算法、数据分析、硬件/嵌入式、研发/工程"
+    },
+    {
+      "company": "零跑汽车",
+      "title": "AI软件工程师、系统软件工程师（底盘/热管理）、热管理应用软件工程师、全地形应用软件工程师、悬架控制应用软件工程师、底盘应用软件工程师、制动电控系统工程师、转向应用软件工程师、转向电控工程师、控制器系......",
+      "program": null,
+      "industry": "制造业",
+      "cities": [
+        "重庆",
+        "杭州",
+        "湖州",
+        "金华",
+        "上海",
+        "天津",
+        "郑州",
+        "武汉",
+        "长沙",
+        "广州",
+        "成都",
+        "西安",
+        "义乌"
+      ],
+      "provinces": [
+        "重庆",
+        "浙江",
+        "上海",
+        "天津",
+        "河南",
+        "湖北",
+        "湖南",
+        "广东",
+        "四川",
+        "陕西"
+      ],
+      "locations": [
+        {
+          "city": "重庆",
+          "province": "重庆"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "湖州",
+          "province": "浙江"
+        },
+        {
+          "city": "金华",
+          "province": "浙江"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "天津",
+          "province": "天津"
+        },
+        {
+          "city": "郑州",
+          "province": "河南"
+        },
+        {
+          "city": "武汉",
+          "province": "湖北"
+        },
+        {
+          "city": "长沙",
+          "province": "湖南"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "西安",
+          "province": "陕西"
+        },
+        {
+          "city": "义乌",
+          "province": null
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-24T10:37:15+08:00",
+      "source": "手动导入",
+      "sourceUrl": null,
+      "applyUrl": "https://leapmotor1.zhiye.com/campus",
+      "announcementUrl": "https://mp.weixin.qq.com/s/RA3Tk_KF6lXJ-MIDf1k_oQ",
+      "verification": "unverified",
+      "id": "manual-56fd4696a4a286f92c10",
+      "__carryFrom": "",
+      "manualUpdatedAt": "2026-11-21T08:50:23.245Z",
+      "family": "算法、研发/工程"
+    },
+    {
       "company": "北汽集团",
       "title": "智能营销专项管理、海外项目岗、全媒体营销岗、客户研究岗、销售策略岗、供应链运营、海外业务管培生、战略规划与产业落地岗（动力电池循环利用方向）、汽车绿色供应链工程师、整车体验产品经理、座舱产品经理（硬件）、座舱产品经理（软件） 等142个校招岗位",
       "program": null,
@@ -11006,6 +14056,52 @@
       "id": "manual-baa2d59baf398fce2ab0",
       "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
       "family": "软件开发（综合）、硬件/嵌入式、产品、运营、销售/市场、管培生、职能"
+    },
+    {
+      "company": "新易盛",
+      "title": "光芯片设计,MEMS芯片设计,MEMS工艺,硅光工艺整合,结构工程师,嵌入式软件开发,硬件开发,自动化软件开发,光学设计,光封装设计,硅光测试,信息化开发,信息化实施,射频仿真,国际大客户销售,数据分析,设备工艺,产品工艺,硬件测试,质量管理,采购管理,生产储备干部,财务会计,泰语管培生,英语管培生",
+      "program": null,
+      "industry": "电子/通信/半导体",
+      "cities": [
+        "成都",
+        "海外",
+        "泰国",
+        "上海"
+      ],
+      "provinces": [
+        "四川",
+        "上海"
+      ],
+      "locations": [
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "海外",
+          "province": null
+        },
+        {
+          "city": "泰国",
+          "province": null
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-23T19:53:06+08:00",
+      "source": "手动导入",
+      "sourceUrl": null,
+      "applyUrl": "https://eoptolink.zhiye.com/campus/jobs",
+      "announcementUrl": "https://mp.weixin.qq.com/s/Hg9egFlhw8Xbt9b12uqluw",
+      "verification": "unverified",
+      "id": "manual-386743f39ed5ae3f914a",
+      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
+      "family": "数据分析、测试、硬件/嵌入式、金融/财务、销售/市场、管培生、职能、研发/工程"
     },
     {
       "company": "中国电建福建院",
@@ -38119,6 +41215,22 @@
         {
           "city": "衢州",
           "province": "浙江"
+        },
+        {
+          "city": "金华",
+          "province": "浙江"
+        },
+        {
+          "city": "酒泉",
+          "province": "甘肃"
+        },
+        {
+          "city": "兰溪",
+          "province": null
+        },
+        {
+          "city": "玉门",
+          "province": null
         }
       ],
       "cohort": "2027届",
@@ -39567,6 +42679,65 @@
       "announcementUrl": "https://mp.weixin.qq.com/s/wpw607olAQb7CrM6Zja28Q",
       "verification": "unverified",
       "family": "设计、金融/财务、研发/工程"
+    },
+    {
+      "company": "联芸科技",
+      "title": "数字电路设计、数字电路验证、数字中端设计、数字后端设计、模拟电路设计、模拟版图设计、嵌入式软件、嵌入式软件-AI端侧方向、嵌入式软件测试、存储介质、纠错算法、算法(感知方向)、AI算法、硬件开发、芯片产品-PE、项目经理、现场技术支持-FAE",
+      "program": null,
+      "industry": "电子/通信/半导体",
+      "cities": [
+        "成都",
+        "广州",
+        "杭州",
+        "上海",
+        "深圳",
+        "苏州"
+      ],
+      "provinces": [
+        "四川",
+        "广东",
+        "浙江",
+        "上海",
+        "江苏"
+      ],
+      "locations": [
+        {
+          "city": "成都",
+          "province": "四川"
+        },
+        {
+          "city": "广州",
+          "province": "广东"
+        },
+        {
+          "city": "杭州",
+          "province": "浙江"
+        },
+        {
+          "city": "上海",
+          "province": "上海"
+        },
+        {
+          "city": "深圳",
+          "province": "广东"
+        },
+        {
+          "city": "苏州",
+          "province": "江苏"
+        }
+      ],
+      "cohort": "2027届",
+      "batch": "秋招专场",
+      "deadline": null,
+      "updatedAt": "2026-12-21T10:58:47+08:00",
+      "source": "手动导入",
+      "sourceUrl": null,
+      "applyUrl": "https://maxio-tech1.zhiye.com/campus/jobs?memory=&silence=1",
+      "announcementUrl": "https://mp.weixin.qq.com/s/WGIz357VqD5_KSWulCIlGg",
+      "verification": "unverified",
+      "id": "manual-5ca7151b764fc8605f1c",
+      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
+      "family": "算法、测试、硬件/嵌入式、研发/工程"
     },
     {
       "id": "offer-ext_OTYwNTM=",
@@ -47589,697 +50760,6 @@
       "id": "manual-b3d377720a7c3eac0217",
       "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
       "family": "金融/财务、职能、研发/工程"
-    },
-    {
-      "id": "offer-ext_OTYzMTU=",
-      "company": "浙江零跑科技股份有限公司",
-      "title": "管培生、法务合规、运营、工程师、硬件",
-      "program": "零跑汽车27届秋招补录",
-      "industry": "汽车制造/维修/零配件",
-      "cities": [
-        "杭州",
-        "上海",
-        "金华",
-        "广州",
-        "长沙",
-        "郑州",
-        "成都",
-        "武汉",
-        "天津",
-        "西安",
-        "重庆",
-        "湖州",
-        "义乌"
-      ],
-      "provinces": [
-        "浙江",
-        "上海",
-        "广东",
-        "湖南",
-        "河南",
-        "四川",
-        "湖北",
-        "天津",
-        "陕西",
-        "重庆"
-      ],
-      "locations": [
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "上海",
-          "province": "上海"
-        },
-        {
-          "city": "金华",
-          "province": "浙江"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "长沙",
-          "province": "湖南"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "天津",
-          "province": "天津"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "重庆",
-          "province": "重庆"
-        },
-        {
-          "city": "湖州",
-          "province": "浙江"
-        },
-        {
-          "city": "义乌",
-          "province": null
-        }
-      ],
-      "cohort": "2027届",
-      "batch": "秋招补招",
-      "deadline": null,
-      "updatedAt": "2026-12-24T10:37:15+08:00",
-      "source": "零跑招聘",
-      "sourceUrl": null,
-      "applyUrl": "https://leapmotor1.zhiye.com/campus",
-      "announcementUrl": "https://mp.weixin.qq.com/s/d6R6-tKlG6eMhdqaV0VSxw",
-      "verification": "unverified",
-      "family": "硬件/嵌入式、运营、管培生、职能、研发/工程"
-    },
-    {
-      "id": "offer-ext_OTI0NTk=",
-      "company": "浙江零跑科技股份有限公司",
-      "title": "校招-电驱NVH性能工程师、校招-电机设计工程师、校招-应用软件工程师（车载电源）、校招-AI客服系统运营专员、校招-电源控制算法工程师、校招-电控算法工程师（主驱/压缩机）、校招-SLAM算法工程师-机器学习方向、校招-电池算法工程师、校招-世界模型算法工程师、校招-端到端算法工程师、校招-质量工程师、校招-焊装工艺工程师 等100个校招岗位",
-      "program": "零跑汽车2026届校园招聘",
-      "industry": "汽车制造/维修/零配件",
-      "cities": [
-        "金华",
-        "天津",
-        "上海",
-        "杭州",
-        "湖州",
-        "郑州",
-        "武汉",
-        "长沙",
-        "广州",
-        "重庆",
-        "成都",
-        "西安",
-        "义乌"
-      ],
-      "provinces": [
-        "浙江",
-        "天津",
-        "上海",
-        "河南",
-        "湖北",
-        "湖南",
-        "广东",
-        "重庆",
-        "四川",
-        "陕西"
-      ],
-      "locations": [
-        {
-          "city": "金华",
-          "province": "浙江"
-        },
-        {
-          "city": "天津",
-          "province": "天津"
-        },
-        {
-          "city": "上海",
-          "province": "上海"
-        },
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "湖州",
-          "province": "浙江"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "长沙",
-          "province": "湖南"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "重庆",
-          "province": "重庆"
-        },
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "义乌",
-          "province": null
-        }
-      ],
-      "cohort": "2026届、2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-24T10:37:15+08:00",
-      "source": "零跑汽车招聘官网",
-      "sourceUrl": null,
-      "applyUrl": "https://leapmotor1.zhiye.com/campus",
-      "announcementUrl": "https://leapmotor1.zhiye.com/campus",
-      "verification": "unverified",
-      "family": "算法、运营、职能、研发/工程"
-    },
-    {
-      "id": "xixicc-d7fc731880658658568b",
-      "company": "零跑汽车",
-      "title": "校招-电驱NVH性能工程师、校招-电机设计工程师、校招-应用软件工程师（车载电源）、校招-AI客服系统运营专员、校招-电源控制算法工程师、校招-电控算法工程师（主驱/压缩机）、校招-SLAM算法工程师-机器学习方向、校招-电池算法工程师、校招-世界模型算法工程师、校招-端到端算法工程师、校招-质量工程师、校招-焊装工艺工程师 等100个校招岗位",
-      "program": "零售管培生",
-      "industry": "新能源车企",
-      "cities": [
-        "天津",
-        "上海",
-        "杭州",
-        "湖州",
-        "金华",
-        "郑州",
-        "武汉",
-        "长沙",
-        "广州",
-        "重庆",
-        "成都",
-        "西安",
-        "义乌"
-      ],
-      "provinces": [
-        "天津",
-        "上海",
-        "浙江",
-        "河南",
-        "湖北",
-        "湖南",
-        "广东",
-        "重庆",
-        "四川",
-        "陕西"
-      ],
-      "locations": [
-        {
-          "city": "天津",
-          "province": "天津"
-        },
-        {
-          "city": "上海",
-          "province": "上海"
-        },
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "湖州",
-          "province": "浙江"
-        },
-        {
-          "city": "金华",
-          "province": "浙江"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "长沙",
-          "province": "湖南"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "重庆",
-          "province": "重庆"
-        },
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "义乌",
-          "province": null
-        }
-      ],
-      "cohort": "2026届、2027届",
-      "batch": "正式批",
-      "deadline": null,
-      "updatedAt": "2026-12-24T10:37:15+08:00",
-      "source": "xixicc2027",
-      "sourceUrl": "https://github.com/xixicc186/xixicc2027/blob/main/jobs.json",
-      "applyUrl": "https://leapmotor1.zhiye.com/campus/jobs?memory=%7B%7D&silence=1",
-      "announcementUrl": null,
-      "verification": "unverified",
-      "family": "算法、运营、职能、研发/工程"
-    },
-    {
-      "company": "零跑汽车",
-      "title": "校招-电驱NVH性能工程师、校招-电机设计工程师、校招-应用软件工程师（车载电源）、校招-AI客服系统运营专员、校招-电源控制算法工程师、校招-电控算法工程师（主驱/压缩机）、校招-SLAM算法工程师-机器学习方向、校招-电池算法工程师、校招-世界模型算法工程师、校招-端到端算法工程师、校招-质量工程师、校招-焊装工艺工程师 等100个校招岗位",
-      "program": null,
-      "industry": "制造业",
-      "cities": [
-        "成都",
-        "重庆",
-        "广州",
-        "杭州",
-        "金华",
-        "上海",
-        "天津",
-        "武汉",
-        "西安",
-        "长沙",
-        "郑州",
-        "湖州",
-        "义乌"
-      ],
-      "provinces": [
-        "四川",
-        "重庆",
-        "广东",
-        "浙江",
-        "上海",
-        "天津",
-        "湖北",
-        "陕西",
-        "湖南",
-        "河南"
-      ],
-      "locations": [
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "重庆",
-          "province": "重庆"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "金华",
-          "province": "浙江"
-        },
-        {
-          "city": "上海",
-          "province": "上海"
-        },
-        {
-          "city": "天津",
-          "province": "天津"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "长沙",
-          "province": "湖南"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "湖州",
-          "province": "浙江"
-        },
-        {
-          "city": "义乌",
-          "province": null
-        }
-      ],
-      "cohort": "2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-24T10:37:15+08:00",
-      "source": "手动导入",
-      "sourceUrl": null,
-      "applyUrl": "https://leapmotor1.zhiye.com/campus",
-      "announcementUrl": "https://mp.weixin.qq.com/s/uXA94p5o04U9BLyP-5XKOg",
-      "verification": "unverified",
-      "id": "manual-31baca849a27b9fda8d1",
-      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
-      "family": "算法、运营、职能、研发/工程"
-    },
-    {
-      "company": "零跑汽车",
-      "title": "智驾算法类、三电算法类、软件开发类、硬件开发类、电池研发类、电驱研发类、汽车电子研发类、整车研发类、大数据类、质量类、技术类、制造类、供应链类、采购类、IT类、职能类、工艺类、物流类",
-      "program": null,
-      "industry": "制造业",
-      "cities": [
-        "杭州",
-        "湖州",
-        "金华",
-        "天津",
-        "上海",
-        "郑州",
-        "武汉",
-        "长沙",
-        "广州",
-        "重庆",
-        "成都",
-        "西安",
-        "义乌"
-      ],
-      "provinces": [
-        "浙江",
-        "天津",
-        "上海",
-        "河南",
-        "湖北",
-        "湖南",
-        "广东",
-        "重庆",
-        "四川",
-        "陕西"
-      ],
-      "locations": [
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "湖州",
-          "province": "浙江"
-        },
-        {
-          "city": "金华",
-          "province": "浙江"
-        },
-        {
-          "city": "天津",
-          "province": "天津"
-        },
-        {
-          "city": "上海",
-          "province": "上海"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "长沙",
-          "province": "湖南"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "重庆",
-          "province": "重庆"
-        },
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "义乌",
-          "province": null
-        }
-      ],
-      "cohort": "2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-24T10:37:15+08:00",
-      "source": "手动导入",
-      "sourceUrl": null,
-      "applyUrl": "https://leapmotor1.zhiye.com/campus/jobs",
-      "announcementUrl": "https://mp.weixin.qq.com/s/uHIkXxj_4vq6qWre8JbOgg",
-      "verification": "unverified",
-      "id": "manual-0c984f610f1d1212297c",
-      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
-      "family": "算法、数据分析、硬件/嵌入式、职能、研发/工程"
-    },
-    {
-      "company": "零跑汽车",
-      "title": "智驾算法类（含AI方向）,三电算法类,嵌软类,硬件类,大数据类,整车研发类,电池研发类,电驱研发类",
-      "program": null,
-      "industry": "能源/化工/环保",
-      "cities": [
-        "杭州",
-        "天津",
-        "上海",
-        "湖州",
-        "金华",
-        "郑州",
-        "武汉",
-        "长沙",
-        "广州",
-        "重庆",
-        "成都",
-        "西安",
-        "义乌"
-      ],
-      "provinces": [
-        "浙江",
-        "天津",
-        "上海",
-        "河南",
-        "湖北",
-        "湖南",
-        "广东",
-        "重庆",
-        "四川",
-        "陕西"
-      ],
-      "locations": [
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "天津",
-          "province": "天津"
-        },
-        {
-          "city": "上海",
-          "province": "上海"
-        },
-        {
-          "city": "湖州",
-          "province": "浙江"
-        },
-        {
-          "city": "金华",
-          "province": "浙江"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "长沙",
-          "province": "湖南"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "重庆",
-          "province": "重庆"
-        },
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "义乌",
-          "province": null
-        }
-      ],
-      "cohort": "2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-24T10:37:15+08:00",
-      "source": "手动导入",
-      "sourceUrl": null,
-      "applyUrl": "https://leapmotor1.zhiye.com/campus",
-      "announcementUrl": "https://mp.weixin.qq.com/s/yk8Cy9PPKuMJj-COKpcCow",
-      "verification": "unverified",
-      "id": "manual-3b142e40615b7594ede9",
-      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
-      "family": "算法、数据分析、硬件/嵌入式、研发/工程"
-    },
-    {
-      "company": "零跑汽车",
-      "title": "AI软件工程师、系统软件工程师（底盘/热管理）、热管理应用软件工程师、全地形应用软件工程师、悬架控制应用软件工程师、底盘应用软件工程师、制动电控系统工程师、转向应用软件工程师、转向电控工程师、控制器系......",
-      "program": null,
-      "industry": "制造业",
-      "cities": [
-        "重庆",
-        "杭州",
-        "湖州",
-        "金华",
-        "上海",
-        "天津",
-        "郑州",
-        "武汉",
-        "长沙",
-        "广州",
-        "成都",
-        "西安",
-        "义乌"
-      ],
-      "provinces": [
-        "重庆",
-        "浙江",
-        "上海",
-        "天津",
-        "河南",
-        "湖北",
-        "湖南",
-        "广东",
-        "四川",
-        "陕西"
-      ],
-      "locations": [
-        {
-          "city": "重庆",
-          "province": "重庆"
-        },
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "湖州",
-          "province": "浙江"
-        },
-        {
-          "city": "金华",
-          "province": "浙江"
-        },
-        {
-          "city": "上海",
-          "province": "上海"
-        },
-        {
-          "city": "天津",
-          "province": "天津"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "长沙",
-          "province": "湖南"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "义乌",
-          "province": null
-        }
-      ],
-      "cohort": "2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-24T10:37:15+08:00",
-      "source": "手动导入",
-      "sourceUrl": null,
-      "applyUrl": "https://leapmotor1.zhiye.com/campus",
-      "announcementUrl": "https://mp.weixin.qq.com/s/RA3Tk_KF6lXJ-MIDf1k_oQ",
-      "verification": "unverified",
-      "id": "manual-56fd4696a4a286f92c10",
-      "__carryFrom": "",
-      "manualUpdatedAt": "2026-11-21T08:50:23.245Z",
-      "family": "算法、研发/工程"
     },
     {
       "id": "offer-ext_OTUwMjc=",
@@ -132235,65 +134715,6 @@
       "family": "产品、运营、管培生、职能"
     },
     {
-      "company": "联芸科技",
-      "title": "数字电路设计、数字电路验证、数字中端设计、数字后端设计、模拟电路设计、模拟版图设计、嵌入式软件、嵌入式软件-AI端侧方向、嵌入式软件测试、存储介质、纠错算法、算法(感知方向)、AI算法、硬件开发、芯片产品-PE、项目经理、现场技术支持-FAE",
-      "program": null,
-      "industry": "电子/通信/半导体",
-      "cities": [
-        "成都",
-        "广州",
-        "杭州",
-        "上海",
-        "深圳",
-        "苏州"
-      ],
-      "provinces": [
-        "四川",
-        "广东",
-        "浙江",
-        "上海",
-        "江苏"
-      ],
-      "locations": [
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "上海",
-          "province": "上海"
-        },
-        {
-          "city": "深圳",
-          "province": "广东"
-        },
-        {
-          "city": "苏州",
-          "province": "江苏"
-        }
-      ],
-      "cohort": "2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-21T10:58:47+08:00",
-      "source": "手动导入",
-      "sourceUrl": null,
-      "applyUrl": "https://maxio-tech1.zhiye.com/campus/jobs?memory=&silence=1",
-      "announcementUrl": "https://mp.weixin.qq.com/s/WGIz357VqD5_KSWulCIlGg",
-      "verification": "unverified",
-      "id": "manual-5ca7151b764fc8605f1c",
-      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
-      "family": "算法、测试、硬件/嵌入式、研发/工程"
-    },
-    {
       "company": "懂车帝",
       "title": "大模型产品经理、大模型产品运营、平台AI产品经理、用户产品经理-AI方向、商业产品经理、广告产品经理、培训运营-二手车方向、大客户销售、营销顾问、汽车专业编辑、汽车节目编导",
       "program": null,
@@ -133001,7 +135422,7 @@
       "cohort": "2027届、2026届",
       "batch": "秋招专场",
       "deadline": null,
-      "updatedAt": "2026-12-03T18:23:00+08:00",
+      "updatedAt": "2026-12-28T17:40:10+08:00",
       "source": "手动导入",
       "sourceUrl": null,
       "applyUrl": "https://sf-auto1.zhiye.com/campus/jobs",
@@ -134647,52 +137068,6 @@
       "id": "manual-19795554f1c500db6a3e",
       "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
       "family": "算法、设计、销售/市场、职能、研发/工程"
-    },
-    {
-      "company": "新易盛",
-      "title": "光芯片设计,MEMS芯片设计,MEMS工艺,硅光工艺整合,结构工程师,嵌入式软件开发,硬件开发,自动化软件开发,光学设计,光封装设计,硅光测试,信息化开发,信息化实施,射频仿真,国际大客户销售,数据分析,设备工艺,产品工艺,硬件测试,质量管理,采购管理,生产储备干部,财务会计,泰语管培生,英语管培生",
-      "program": null,
-      "industry": "电子/通信/半导体",
-      "cities": [
-        "成都",
-        "海外",
-        "泰国",
-        "上海"
-      ],
-      "provinces": [
-        "四川",
-        "上海"
-      ],
-      "locations": [
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "海外",
-          "province": null
-        },
-        {
-          "city": "泰国",
-          "province": null
-        },
-        {
-          "city": "上海",
-          "province": "上海"
-        }
-      ],
-      "cohort": "2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-23T19:53:06+08:00",
-      "source": "手动导入",
-      "sourceUrl": null,
-      "applyUrl": "https://eoptolink.zhiye.com/campus/jobs",
-      "announcementUrl": "https://mp.weixin.qq.com/s/Hg9egFlhw8Xbt9b12uqluw",
-      "verification": "unverified",
-      "id": "manual-386743f39ed5ae3f914a",
-      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
-      "family": "数据分析、测试、硬件/嵌入式、金融/财务、销售/市场、管培生、职能、研发/工程"
     },
     {
       "company": "奇瑞汽车-捷途汽车（捷途品牌事业部）",
@@ -203056,603 +205431,6 @@
       "family": "算法、销售/市场、职能、研发/工程"
     },
     {
-      "id": "offer-ext_OTQ0NDE=",
-      "company": "南京科远智慧科技集团股份有限公司",
-      "title": "IT技术、研发类、工程师、硬件",
-      "program": "科远智慧2027校园招聘",
-      "industry": "机械/制造业",
-      "cities": [
-        "南京",
-        "西安",
-        "太原",
-        "全国",
-        "石家庄",
-        "呼和浩特",
-        "沈阳",
-        "长春",
-        "哈尔滨",
-        "杭州",
-        "合肥",
-        "济南",
-        "郑州",
-        "武汉",
-        "广州",
-        "广西",
-        "成都",
-        "贵阳",
-        "昆明",
-        "兰州",
-        "乌鲁木齐"
-      ],
-      "provinces": [
-        "江苏",
-        "陕西",
-        "山西",
-        "河北",
-        "内蒙古",
-        "辽宁",
-        "吉林",
-        "黑龙江",
-        "浙江",
-        "安徽",
-        "山东",
-        "河南",
-        "湖北",
-        "广东",
-        "广西",
-        "四川",
-        "贵州",
-        "云南",
-        "甘肃",
-        "新疆"
-      ],
-      "locations": [
-        {
-          "city": "南京",
-          "province": "江苏"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "太原",
-          "province": "山西"
-        },
-        {
-          "city": "全国",
-          "province": null
-        },
-        {
-          "city": "石家庄",
-          "province": "河北"
-        },
-        {
-          "city": "呼和浩特",
-          "province": "内蒙古"
-        },
-        {
-          "city": "沈阳",
-          "province": "辽宁"
-        },
-        {
-          "city": "长春",
-          "province": "吉林"
-        },
-        {
-          "city": "哈尔滨",
-          "province": "黑龙江"
-        },
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "合肥",
-          "province": "安徽"
-        },
-        {
-          "city": "济南",
-          "province": "山东"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "广西",
-          "province": "广西"
-        },
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "贵阳",
-          "province": "贵州"
-        },
-        {
-          "city": "昆明",
-          "province": "云南"
-        },
-        {
-          "city": "兰州",
-          "province": "甘肃"
-        },
-        {
-          "city": "乌鲁木齐",
-          "province": "新疆"
-        }
-      ],
-      "cohort": "2026届、2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-24T17:03:15+08:00",
-      "source": "微信公众号",
-      "sourceUrl": null,
-      "applyUrl": "https://sciyon.zhiye.com/",
-      "announcementUrl": "https://mp.weixin.qq.com/s/GMmxbIMB0TxqAdM3OCh6rg",
-      "verification": "unverified",
-      "family": "软件开发（综合）、硬件/嵌入式、研发/工程"
-    },
-    {
-      "id": "offer-ext_OTAxMDk=",
-      "company": "南京科远智慧科技集团股份有限公司",
-      "title": "设计、工程师、硬件",
-      "program": "科远智慧2027届校园招聘",
-      "industry": "机械/制造业",
-      "cities": [
-        "南京",
-        "贵阳",
-        "重庆",
-        "郑州",
-        "昆明",
-        "长春",
-        "哈尔滨",
-        "成都",
-        "济南",
-        "呼和浩特",
-        "沈阳",
-        "西安",
-        "石家庄",
-        "兰州",
-        "乌鲁木齐",
-        "杭州",
-        "武汉",
-        "合肥",
-        "太原",
-        "广州",
-        "广西"
-      ],
-      "provinces": [
-        "江苏",
-        "贵州",
-        "重庆",
-        "河南",
-        "云南",
-        "吉林",
-        "黑龙江",
-        "四川",
-        "山东",
-        "内蒙古",
-        "辽宁",
-        "陕西",
-        "河北",
-        "甘肃",
-        "新疆",
-        "浙江",
-        "湖北",
-        "安徽",
-        "山西",
-        "广东",
-        "广西"
-      ],
-      "locations": [
-        {
-          "city": "南京",
-          "province": "江苏"
-        },
-        {
-          "city": "贵阳",
-          "province": "贵州"
-        },
-        {
-          "city": "重庆",
-          "province": "重庆"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "昆明",
-          "province": "云南"
-        },
-        {
-          "city": "长春",
-          "province": "吉林"
-        },
-        {
-          "city": "哈尔滨",
-          "province": "黑龙江"
-        },
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "济南",
-          "province": "山东"
-        },
-        {
-          "city": "呼和浩特",
-          "province": "内蒙古"
-        },
-        {
-          "city": "沈阳",
-          "province": "辽宁"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "石家庄",
-          "province": "河北"
-        },
-        {
-          "city": "兰州",
-          "province": "甘肃"
-        },
-        {
-          "city": "乌鲁木齐",
-          "province": "新疆"
-        },
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "合肥",
-          "province": "安徽"
-        },
-        {
-          "city": "太原",
-          "province": "山西"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "广西",
-          "province": "广西"
-        }
-      ],
-      "cohort": "2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-24T17:03:15+08:00",
-      "source": "科远智慧招聘",
-      "sourceUrl": null,
-      "applyUrl": "https://sciyon.zhiye.com/",
-      "announcementUrl": "https://mp.weixin.qq.com/s/0IbSvOckkOHA33IvqfMxPA",
-      "verification": "unverified",
-      "family": "硬件/嵌入式、设计、研发/工程"
-    },
-    {
-      "company": "科远智慧",
-      "title": "智能控制算法工程师,智能发电技术工程师,燃机控制算法工程师,C++开发工程师,嵌入式软件开发工程师,嵌入式硬件开发工程师,Java开发工程师,电力现货交易算法工程师,调度排程开发工程师,控制技术工程师,运动控制算法工程师,装备智能化开发工程师,电力开发工程师,液压设计工程师,自控技术工程师,电气技术工程师,行业应用工程师",
-      "program": null,
-      "industry": "IT/互联网/游戏",
-      "cities": [
-        "成都",
-        "重庆",
-        "贵阳",
-        "哈尔滨",
-        "杭州",
-        "合肥",
-        "呼和浩特",
-        "济南",
-        "昆明",
-        "兰州",
-        "南京",
-        "沈阳",
-        "石家庄",
-        "太原",
-        "乌鲁木齐",
-        "武汉",
-        "西安",
-        "长春",
-        "郑州",
-        "广州",
-        "广西"
-      ],
-      "provinces": [
-        "四川",
-        "重庆",
-        "贵州",
-        "黑龙江",
-        "浙江",
-        "安徽",
-        "内蒙古",
-        "山东",
-        "云南",
-        "甘肃",
-        "江苏",
-        "辽宁",
-        "河北",
-        "山西",
-        "新疆",
-        "湖北",
-        "陕西",
-        "吉林",
-        "河南",
-        "广东",
-        "广西"
-      ],
-      "locations": [
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "重庆",
-          "province": "重庆"
-        },
-        {
-          "city": "贵阳",
-          "province": "贵州"
-        },
-        {
-          "city": "哈尔滨",
-          "province": "黑龙江"
-        },
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "合肥",
-          "province": "安徽"
-        },
-        {
-          "city": "呼和浩特",
-          "province": "内蒙古"
-        },
-        {
-          "city": "济南",
-          "province": "山东"
-        },
-        {
-          "city": "昆明",
-          "province": "云南"
-        },
-        {
-          "city": "兰州",
-          "province": "甘肃"
-        },
-        {
-          "city": "南京",
-          "province": "江苏"
-        },
-        {
-          "city": "沈阳",
-          "province": "辽宁"
-        },
-        {
-          "city": "石家庄",
-          "province": "河北"
-        },
-        {
-          "city": "太原",
-          "province": "山西"
-        },
-        {
-          "city": "乌鲁木齐",
-          "province": "新疆"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "长春",
-          "province": "吉林"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "广西",
-          "province": "广西"
-        }
-      ],
-      "cohort": "2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-24T17:03:15+08:00",
-      "source": "手动导入",
-      "sourceUrl": null,
-      "applyUrl": "https://sciyon.zhiye.com/campus/jobs",
-      "announcementUrl": "https://mp.weixin.qq.com/s/0IbSvOckkOHA33IvqfMxPA",
-      "verification": "unverified",
-      "id": "manual-f77dd558243bf586f444",
-      "manualUpdatedAt": "2026-10-09T05:17:08.197Z",
-      "family": "后端开发、算法、硬件/嵌入式、研发/工程"
-    },
-    {
-      "company": "科远智慧",
-      "title": "智能控制系统开发工程师,智能发电技术工程师,燃机控制算法工程师,C++开发工程师,嵌入式硬件开发工程师,嵌入式软件开发工程师,JAVA开发工程师,电力开发工程师,智能控制工程师,控制优化工程师,透平控制技术工程师,化工控制技术工程师,冶金控制技术工程师,调度排程开发工程师,运动控制算法工程师,自控技术工程师,电气项目工程师,行业应用工程师",
-      "program": null,
-      "industry": "制造业",
-      "cities": [
-        "南京",
-        "全国",
-        "石家庄",
-        "太原",
-        "西安",
-        "呼和浩特",
-        "沈阳",
-        "长春",
-        "哈尔滨",
-        "杭州",
-        "合肥",
-        "济南",
-        "郑州",
-        "武汉",
-        "广州",
-        "广西",
-        "成都",
-        "贵阳",
-        "昆明",
-        "兰州",
-        "乌鲁木齐"
-      ],
-      "provinces": [
-        "江苏",
-        "河北",
-        "山西",
-        "陕西",
-        "内蒙古",
-        "辽宁",
-        "吉林",
-        "黑龙江",
-        "浙江",
-        "安徽",
-        "山东",
-        "河南",
-        "湖北",
-        "广东",
-        "广西",
-        "四川",
-        "贵州",
-        "云南",
-        "甘肃",
-        "新疆"
-      ],
-      "locations": [
-        {
-          "city": "南京",
-          "province": "江苏"
-        },
-        {
-          "city": "全国",
-          "province": null
-        },
-        {
-          "city": "石家庄",
-          "province": "河北"
-        },
-        {
-          "city": "太原",
-          "province": "山西"
-        },
-        {
-          "city": "西安",
-          "province": "陕西"
-        },
-        {
-          "city": "呼和浩特",
-          "province": "内蒙古"
-        },
-        {
-          "city": "沈阳",
-          "province": "辽宁"
-        },
-        {
-          "city": "长春",
-          "province": "吉林"
-        },
-        {
-          "city": "哈尔滨",
-          "province": "黑龙江"
-        },
-        {
-          "city": "杭州",
-          "province": "浙江"
-        },
-        {
-          "city": "合肥",
-          "province": "安徽"
-        },
-        {
-          "city": "济南",
-          "province": "山东"
-        },
-        {
-          "city": "郑州",
-          "province": "河南"
-        },
-        {
-          "city": "武汉",
-          "province": "湖北"
-        },
-        {
-          "city": "广州",
-          "province": "广东"
-        },
-        {
-          "city": "广西",
-          "province": "广西"
-        },
-        {
-          "city": "成都",
-          "province": "四川"
-        },
-        {
-          "city": "贵阳",
-          "province": "贵州"
-        },
-        {
-          "city": "昆明",
-          "province": "云南"
-        },
-        {
-          "city": "兰州",
-          "province": "甘肃"
-        },
-        {
-          "city": "乌鲁木齐",
-          "province": "新疆"
-        }
-      ],
-      "cohort": "2027届",
-      "batch": "秋招专场",
-      "deadline": null,
-      "updatedAt": "2026-12-24T17:03:15+08:00",
-      "source": "手动导入",
-      "sourceUrl": null,
-      "applyUrl": "https://sciyon.zhiye.com/campus/jobs",
-      "announcementUrl": "https://mp.weixin.qq.com/s/GMmxbIMB0TxqAdM3OCh6rg",
-      "verification": "unverified",
-      "id": "manual-833f92889eae8be5527a",
-      "__carryFrom": "",
-      "manualUpdatedAt": "2026-11-21T08:50:23.245Z",
-      "family": "后端开发、算法、硬件/嵌入式、研发/工程"
-    },
-    {
       "id": "offer-ext_OTIzMzA=",
       "company": "北京诺禾致源科技股份有限公司",
       "title": "销售、人工智能、运营、研发类、产品经理、工程师",
@@ -207391,7 +209169,7 @@
       "cohort": "2027届",
       "batch": "秋招提前批",
       "deadline": null,
-      "updatedAt": "2026-11-10T07:58:46.647Z",
+      "updatedAt": "2026-12-28T09:04:37.823Z",
       "source": "手动导入",
       "sourceUrl": null,
       "applyUrl": "https://fcn5hvc5qbfs.jobs.feishu.cn/668262/",
